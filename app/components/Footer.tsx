@@ -20,6 +20,9 @@ export default function Footer() {
           <Link href="/blog" className="hover:text-cream">
             Blog
           </Link>
+          <Link href="/a-propos" className="hover:text-cream">
+            À propos d&apos;Acquiz
+          </Link>
           <Link href="/audit-gratuit" className="hover:text-cream">
             Audit gratuit
           </Link>

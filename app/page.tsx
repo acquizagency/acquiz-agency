@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import JsonLd from "./components/site/JsonLd";
 import { faqs } from "./lib/faq";
-import { organizationJsonLd } from "./lib/seo";
+import { organizationJsonLd, websiteJsonLd } from "./lib/seo";
 import Hero from "./components/Hero";
 import LogoBar from "./components/LogoBar";
 import Problem from "./components/Problem";
@@ -22,6 +22,7 @@ export default function Home() {
   return (
     <main>
       <JsonLd data={organizationJsonLd} />
+      <JsonLd data={websiteJsonLd} />
       <JsonLd
         data={{
           "@context": "https://schema.org",

@@ -15,6 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })),
+    { url: absoluteUrl("/a-propos"), lastModified: new Date("2026-12-22"), changeFrequency: "monthly", priority: 0.8 },
     { url: absoluteUrl("/audit-gratuit"), lastModified: LAST_MODIFIED, changeFrequency: "monthly", priority: 0.9 },
     { url: absoluteUrl("/blog"), lastModified: LAST_MODIFIED, changeFrequency: "weekly", priority: 0.6 },
     ...posts.map((p) => ({
