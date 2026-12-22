@@ -36,7 +36,7 @@ export default function Hero() {
         <motion.span
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5 }}
+          transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
           className="mb-6 rounded-full border border-charcoal/20 px-5 py-2 font-body text-base text-charcoal/70"
         >
           Agence experte en publicité en ligne Lead Gen &amp; e-commerce
@@ -45,7 +45,7 @@ export default function Hero() {
         <motion.h1
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.1 }}
+          transition={{ duration: 0.9, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
           className="font-display text-5xl font-bold leading-tight text-charcoal sm:text-6xl md:text-7xl"
         >
           Transformez votre budget pub en{" "}
@@ -61,7 +61,7 @@ export default function Hero() {
         <motion.p
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.2 }}
+          transition={{ duration: 0.9, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
           className="mt-6 max-w-2xl font-body text-lg text-charcoal/70"
         >
           Déléguez votre acquisition digitale à un expert recommandé par les
@@ -72,7 +72,7 @@ export default function Hero() {
         <motion.a
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.3 }}
+          transition={{ duration: 0.9, delay: 0.3, ease: [0.22, 1, 0.36, 1] }}
           href="#contact"
           className="group mt-10 inline-flex items-center gap-2 rounded-full bg-charcoal px-8 py-4 font-body font-semibold text-cream transition-transform hover:scale-[1.03]"
         >
@@ -83,7 +83,7 @@ export default function Hero() {
         <motion.ul
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.4 }}
+          transition={{ duration: 0.9, delay: 0.4, ease: [0.22, 1, 0.36, 1] }}
           className="mt-10 flex flex-col items-center gap-4 font-body text-base text-charcoal/70 sm:flex-row sm:gap-8"
         >
           {trustPoints.map((point) => (
