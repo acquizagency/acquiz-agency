@@ -12,7 +12,6 @@ export type ServicePageData = {
   shortDesc: string;
   imageAlt: string;
   logo?: string;
-  icon?: "chat";
   fullBleedLogo?: boolean;
   badgeClassName?: string;
   metaTitle: string;
@@ -363,7 +362,7 @@ export const services: ServicePageData[] = [
     name: "ChatGPT Ads",
     shortDesc:
       "Des annonces affichées sous les réponses de ChatGPT : mise en place, indices de contexte, créas et mesure.",
-    icon: "chat",
+    logo: "/platform-logos/chatgpt.png",
     metaTitle: "Agence ChatGPT Ads : publicité dans ChatGPT | Acquiz Agency",
     metaDescription:
       "Agence ChatGPT Ads : nous créons et pilotons vos annonces dans ChatGPT, de l'éligibilité à la mesure des conversions. Audit gratuit sous 24h.",

@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import FadeIn from "./FadeIn";
-import { ChatAdsIcon, LandingPageIcon, type IconComponent } from "./PlatformIcon";
+import { LandingPageIcon, type IconComponent } from "./PlatformIcon";
 
 type Service = {
   slug: string;
@@ -60,7 +60,7 @@ const services: Service[] = [
     platform: "ChatGPT Ads",
     sub: "Publicité IA",
     desc: "Annonces sous les réponses de ChatGPT : éligibilité, indices de contexte, créas et mesure, avec un budget de test maîtrisé.",
-    Icon: ChatAdsIcon,
+    logo: "/platform-logos/chatgpt.png",
   },
   {
     slug: "landing-page-cro",

@@ -152,5 +152,12 @@ def chatgpt():
 def cover_service_chatgpt():
     global OUT
     previous, OUT = OUT, f"{ROOT}/public/services"
-    cover("chatgpt-ads.png", "Nos services", "Agence ChatGPT Ads : votre offre dans ChatGPT", "Ads", 130)
+    cover("chatgpt-ads.png", "Nos services", "Agence ChatGPT Ads : votre offre dans ChatGPT", " ", 10)
+    path = f"{OUT}/chatgpt-ads.png"
+    img = Image.open(path).convert("RGBA")
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle([845, 205, 1065, 425], radius=48, fill=(255, 255, 255, 255))
+    logo = Image.open(f"{ROOT}/public/platform-logos/chatgpt.png").convert("RGBA").resize((150, 150), Image.LANCZOS)
+    img.alpha_composite(logo, (880, 240))
+    img.convert("RGB").save(path, optimize=True)
     OUT = previous
