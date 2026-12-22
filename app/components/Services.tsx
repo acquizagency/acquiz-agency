@@ -64,7 +64,18 @@ const services: Service[] = [
   },
 ];
 
-export default function Services() {
+function Card({ linked, slug, children }: { linked: boolean; slug: string; children: React.ReactNode }) {
+  const base = "block h-full rounded-2xl border border-charcoal/10 bg-white/50 p-8";
+  return linked ? (
+    <Link href={`/services/${slug}`} className={`group ${base} transition-colors hover:border-charcoal/30`}>
+      {children}
+    </Link>
+  ) : (
+    <div className={base}>{children}</div>
+  );
+}
+
+export default function Services({ linked = true }: { linked?: boolean }) {
   return (
     <section className="mx-auto max-w-6xl px-6 py-24">
       <FadeIn>
@@ -79,10 +90,7 @@ export default function Services() {
       <div className="mt-14 grid gap-6 sm:grid-cols-2">
         {services.map(({ slug, platform, sub, desc, logo, fullBleedLogo, badgeClassName, Icon }, i) => (
           <FadeIn key={platform} delay={i * 0.1}>
-            <Link
-              href={`/services/${slug}`}
-              className="group block h-full rounded-2xl border border-charcoal/10 bg-white/50 p-8 transition-colors hover:border-charcoal/30"
-            >
+            <Card linked={linked} slug={slug}>
               <span
                 className={`flex h-12 w-12 items-center justify-center overflow-hidden rounded-xl ${
                   badgeClassName ?? (logo ? (fullBleedLogo ? "" : "bg-white") : "bg-charcoal text-cream")
@@ -105,11 +113,13 @@ export default function Services() {
                 {sub && <span className="ml-2 font-body text-sm font-normal text-charcoal/50">{sub}</span>}
               </h3>
               <p className="mt-3 font-body text-charcoal/70">{desc}</p>
-              <span className="mt-5 inline-block font-body text-sm font-semibold text-charcoal">
-                En savoir plus{" "}
-                <span className="inline-block transition-transform group-hover:translate-x-1">→</span>
-              </span>
-            </Link>
+              {linked && (
+                <span className="mt-5 inline-block font-body text-sm font-semibold text-charcoal">
+                  En savoir plus{" "}
+                  <span className="inline-block transition-transform group-hover:translate-x-1">→</span>
+                </span>
+              )}
+            </Card>
           </FadeIn>
         ))}
       </div>

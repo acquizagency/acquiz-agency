@@ -118,7 +118,7 @@ export default function AuditPage() {
       </p>
       <div className="mt-8">
         <Link
-          href="/#contact"
+          href="/contact"
           className="inline-flex items-center gap-2 rounded-full bg-charcoal px-7 py-3.5 font-body font-semibold text-cream transition-transform hover:scale-[1.03]"
         >
           Demander mon audit gratuit →

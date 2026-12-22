@@ -82,7 +82,7 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
 
       <div className="mt-8">
         <Link
-          href="/#contact"
+          href="/contact"
           className="inline-flex items-center gap-2 rounded-full bg-charcoal px-7 py-3.5 font-body font-semibold text-cream transition-transform hover:scale-[1.03]"
         >
           Obtenir mon audit gratuit →

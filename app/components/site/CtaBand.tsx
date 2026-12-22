@@ -20,7 +20,7 @@ export default function CtaBand({
         </Link>
       </div>
       <Link
-        href="/#contact"
+        href="/contact"
         className="group inline-flex shrink-0 items-center gap-2 rounded-full bg-cream px-7 py-3.5 font-body font-semibold text-charcoal transition-transform hover:scale-[1.03]"
       >
         Obtenir mon audit gratuit
