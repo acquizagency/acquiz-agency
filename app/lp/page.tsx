@@ -24,7 +24,7 @@ export default function LandingPage() {
       <LogoBar />
       <Problem />
       <Stats />
-      <Services linked={false} hide={["chatgpt-ads"]} />
+      <Services linked={false} />
       <WhyUs />
       <CtaMid />
       <Process />
