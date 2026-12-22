@@ -12,6 +12,8 @@ const clients = [
   { file: "/6-removebg-preview.png", name: "Kiosque Immobilier" },
   { file: "/mirakle.png", name: "Mirakle" },
   { file: "/fd-logo.png", name: "FD" },
+  // Logo sur fond plein : carré arrondi, sans fusion avec le fond de page
+  { file: "/laforet.png", name: "Laforêt", tile: true },
 ];
 
 export default function LogoBar() {
@@ -42,8 +44,8 @@ export default function LogoBar() {
                   width={260}
                   height={104}
                   loading="eager"
-                  className="h-20 w-full object-contain"
-                  style={{ mixBlendMode: "multiply" }}
+                  className={"tile" in client ? "h-20 w-20 rounded-xl" : "h-20 w-full object-contain"}
+                  style={"tile" in client ? undefined : { mixBlendMode: "multiply" }}
                 />
               </div>
             ))}
