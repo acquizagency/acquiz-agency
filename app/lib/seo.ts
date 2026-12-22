@@ -71,7 +71,7 @@ export const organizationJsonLd = {
   logo: absoluteUrl("/logo/monogram-dark.png"),
   image: absoluteUrl("/og-image.png"),
   description:
-    "Acquiz Agency (Acquiz) est une agence d'acquisition en publicité en ligne : Meta Ads, Google Ads, TikTok Ads, LinkedIn Ads, Snap Ads et landing pages optimisées pour la conversion.",
+    "Acquiz Agency (Acquiz) est une agence d'acquisition en publicité en ligne : Meta Ads, Google Ads, TikTok Ads, LinkedIn Ads, Snap Ads, ChatGPT Ads et landing pages optimisées pour la conversion.",
   email: "contact@acquiz.fr",
   telephone: "+33767817910",
   founder: { "@type": "Person", name: "Amin Da Silva" },

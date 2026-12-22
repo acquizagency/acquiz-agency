@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import FadeIn from "./FadeIn";
-import { LandingPageIcon, type IconComponent } from "./PlatformIcon";
+import { ChatAdsIcon, LandingPageIcon, type IconComponent } from "./PlatformIcon";
 
 type Service = {
   slug: string;
@@ -56,6 +56,13 @@ const services: Service[] = [
     badgeClassName: "bg-[#FFFC00]",
   },
   {
+    slug: "chatgpt-ads",
+    platform: "ChatGPT Ads",
+    sub: "Publicité IA",
+    desc: "Annonces sous les réponses de ChatGPT : éligibilité, indices de contexte, créas et mesure, avec un budget de test maîtrisé.",
+    Icon: ChatAdsIcon,
+  },
+  {
     slug: "landing-page-cro",
     platform: "Landing Page",
     sub: "CRO",
@@ -75,7 +82,9 @@ function Card({ linked, slug, children }: { linked: boolean; slug: string; child
   );
 }
 
-export default function Services({ linked = true }: { linked?: boolean }) {
+export default function Services({ linked = true, hide = [] }: { linked?: boolean; hide?: string[] }) {
+  const list = services.filter((s) => !hide.includes(s.slug));
+
   return (
     <section className="mx-auto max-w-6xl px-6 py-24">
       <FadeIn>
@@ -88,8 +97,9 @@ export default function Services({ linked = true }: { linked?: boolean }) {
       </FadeIn>
 
       <div className="mt-14 grid gap-6 sm:grid-cols-2">
-        {services.map(({ slug, platform, sub, desc, logo, fullBleedLogo, badgeClassName, Icon }, i) => (
-          <FadeIn key={platform} delay={i * 0.1}>
+        {list.map(({ slug, platform, sub, desc, logo, fullBleedLogo, badgeClassName, Icon }, i) => (
+          <div key={platform} className={list.length % 2 === 1 && i === list.length - 1 ? "sm:col-span-2" : ""}>
+          <FadeIn delay={i * 0.1}>
             <Card linked={linked} slug={slug}>
               <span
                 className={`flex h-12 w-12 items-center justify-center overflow-hidden rounded-xl ${
@@ -121,6 +131,7 @@ export default function Services({ linked = true }: { linked?: boolean }) {
               )}
             </Card>
           </FadeIn>
+          </div>
         ))}
       </div>
     </section>

@@ -42,7 +42,7 @@ export default function Home() {
           Acquiz, agence d&apos;acquisition en publicité en ligne
         </h1>
         <p className="mx-auto mt-6 max-w-2xl font-body text-lg leading-relaxed text-charcoal/70">
-          Nous pilotons vos campagnes Meta Ads, Google Ads, TikTok Ads, LinkedIn Ads et Snap Ads, et
+          Nous pilotons vos campagnes Meta Ads, Google Ads, TikTok Ads, LinkedIn Ads, Snap Ads et ChatGPT Ads, et
           nous concevons les landing pages qui transforment vos visiteurs en clients.
         </p>
         <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">

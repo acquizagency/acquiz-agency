@@ -11,7 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: absoluteUrl("/services"), lastModified: LAST_MODIFIED, changeFrequency: "monthly", priority: 0.8 },
     ...services.map((s) => ({
       url: absoluteUrl(`/services/${s.slug}`),
-      lastModified: s.slug === "snap-ads" ? new Date("2026-12-22") : LAST_MODIFIED,
+      lastModified: ["snap-ads", "google-ads", "chatgpt-ads"].includes(s.slug) ? new Date("2026-12-22") : LAST_MODIFIED,
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })),

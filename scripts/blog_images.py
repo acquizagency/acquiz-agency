@@ -148,3 +148,9 @@ def chatgpt():
     rr(d, (230, 385, 420, 420), 17, fill=CHAR); text(d, (325, 402), "Publicité identifiée", f(17, True), CREAM, "mm")
     text(d, (240, 450), "Votre titre, votre description et votre image, avec un lien vers votre page", f(21), CHAR, "lm")
     save(img, "chatgpt-ads-emplacement.png", (1200, 520))
+
+def cover_service_chatgpt():
+    global OUT
+    previous, OUT = OUT, f"{ROOT}/public/services"
+    cover("chatgpt-ads.png", "Nos services", "Agence ChatGPT Ads : votre offre dans ChatGPT", "Ads", 130)
+    OUT = previous

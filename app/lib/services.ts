@@ -12,6 +12,7 @@ export type ServicePageData = {
   shortDesc: string;
   imageAlt: string;
   logo?: string;
+  icon?: "chat";
   fullBleedLogo?: boolean;
   badgeClassName?: string;
   metaTitle: string;
@@ -355,6 +356,62 @@ export const services: ServicePageData[] = [
     ],
     relatedServices: ["tiktok-ads", "meta-ads"],
     relatedPosts: ["publicite-snapchat-guide", "cout-agence-publicite-en-ligne", "tiktok-ads-premiere-campagne", "budget-publicitaire-debuter-meta-google-ads", "roas-calcul-objectif"],
+  },
+  {
+    slug: "chatgpt-ads",
+    imageAlt: "Acquiz Agency, agence ChatGPT Ads : création et pilotage de publicités dans ChatGPT",
+    name: "ChatGPT Ads",
+    shortDesc:
+      "Des annonces affichées sous les réponses de ChatGPT : mise en place, indices de contexte, créas et mesure.",
+    icon: "chat",
+    metaTitle: "Agence ChatGPT Ads : publicité dans ChatGPT | Acquiz Agency",
+    metaDescription:
+      "Agence ChatGPT Ads : nous créons et pilotons vos annonces dans ChatGPT, de l'éligibilité à la mesure des conversions. Audit gratuit sous 24h.",
+    h1: "Agence ChatGPT Ads : faites connaître votre offre dans ChatGPT",
+    intro:
+      "Les publicités dans ChatGPT s'affichent sous certaines réponses, au moment où l'internaute se renseigne. C'est un canal jeune, avec ses propres règles. Nous vérifions que votre activité peut y annoncer, puis nous créons et pilotons vos campagnes avec un budget de test maîtrisé.",
+    blocks: [
+      {
+        title: "Ce que nous prenons en charge",
+        bullets: [
+          "Vérification de l'éligibilité de votre activité à la politique publicitaire d'OpenAI",
+          "Création et structuration de vos campagnes dans l'Ads Manager",
+          "Rédaction des indices de contexte, qui décrivent les situations où votre offre est utile",
+          "Titres, descriptions et images au format demandé",
+          "Page de destination cohérente avec l'annonce",
+          "Suivi des conversions, paramètres UTM et reporting clair",
+        ],
+      },
+      {
+        title: "Pour quelles activités",
+        paragraphs: [
+          "OpenAI limite pour l'instant la publicité principalement aux biens de consommation, aux services locaux, au voyage et aux expériences, ainsi qu'aux produits numériques et à la formation. Plusieurs secteurs sont exclus ou très encadrés, notamment la santé, le juridique et la finance.",
+        ],
+      },
+      {
+        title: "Une méthode par le test",
+        paragraphs: [
+          "ChatGPT Ads est en version bêta : nous ne promettons pas de résultat avant d'avoir mesuré. Nous démarrons avec un budget de test défini avec vous, nous suivons le coût par lead ou par vente, puis nous décidons ensemble d'augmenter, d'ajuster ou d'arrêter.",
+          "Le budget publicitaire est payé à OpenAI, qui indique un minimum quotidien de 15 € pour les comptes en euros. Nos frais de gestion sont distincts.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "ChatGPT Ads est-il disponible en France ?",
+        a: "Le centre d'aide d'OpenAI classe la France comme disponible en décembre 2026. Nous vérifions l'accès de votre compte avant de démarrer.",
+      },
+      {
+        q: "Pouvez-vous garantir que ChatGPT cite mon entreprise ?",
+        a: "Non. Les publicités sont distinctes des réponses de ChatGPT : elles s'affichent dans un encart identifié, sous la réponse.",
+      },
+      {
+        q: "Mon activité peut-elle annoncer ?",
+        a: "Cela dépend de votre secteur et des règles d'OpenAI, qui évoluent. C'est la première chose que nous vérifions.",
+      },
+    ],
+    relatedServices: ["google-ads", "meta-ads"],
+    relatedPosts: ["chatgpt-ads-france", "budget-publicitaire-debuter-meta-google-ads", "landing-page-ou-site-web-publicite"],
   },
   {
     slug: "landing-page-cro",

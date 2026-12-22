@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { LandingPageIcon } from "../PlatformIcon";
+import { ChatAdsIcon, LandingPageIcon } from "../PlatformIcon";
 import type { ServicePageData } from "../../lib/services";
 
 export default function ServiceBadge({
@@ -17,6 +17,8 @@ export default function ServiceBadge({
   const background =
     service.badgeClassName ??
     (service.logo ? (service.fullBleedLogo ? "" : "bg-white") : "bg-charcoal text-cream");
+
+  const Icon = service.icon === "chat" ? ChatAdsIcon : LandingPageIcon;
 
   return (
     <span
@@ -41,7 +43,7 @@ export default function ServiceBadge({
           />
         )
       ) : (
-        <LandingPageIcon className={size === "lg" ? "h-8 w-8" : "h-6 w-6"} />
+        <Icon className={size === "lg" ? "h-8 w-8" : "h-6 w-6"} />
       )}
     </span>
   );

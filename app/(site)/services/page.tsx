@@ -10,7 +10,7 @@ import { breadcrumbJsonLd, buildMetadata } from "../../lib/seo";
 export const metadata: Metadata = buildMetadata({
   title: "Services de publicité en ligne | Acquiz Agency",
   description:
-    "Meta Ads, Google Ads, TikTok Ads, LinkedIn Ads, Snap Ads et landing pages : découvrez comment Acquiz Agency génère leads et ventes pour votre activité.",
+    "Meta, Google, TikTok, LinkedIn, Snap, ChatGPT Ads et landing pages : comment Acquiz Agency génère des leads et des ventes pour votre activité.",
   path: "/services",
 });
 

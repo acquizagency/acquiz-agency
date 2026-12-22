@@ -42,7 +42,7 @@ export const posts: Post[] = [
       width: 1200,
       height: 630,
     },
-    relatedServices: ["google-ads", "meta-ads", "landing-page-cro"],
+    relatedServices: ["chatgpt-ads", "google-ads", "landing-page-cro"],
     relatedPosts: ["cout-agence-publicite-en-ligne", "budget-publicitaire-debuter-meta-google-ads", "landing-page-ou-site-web-publicite"],
     faq: [
       {
@@ -155,6 +155,7 @@ export const posts: Post[] = [
         type: "p",
         text: "Vous hésitez à y consacrer un budget ? Notre audit gratuit fait le point sur vos campagnes actuelles et sur la place que ChatGPT Ads pourrait y prendre.",
       },
+      { type: "link", before: "Vous préférez être accompagné ? Découvrez notre offre ", anchor: "agence ChatGPT Ads", href: "/services/chatgpt-ads" },
     ],
   },
   {

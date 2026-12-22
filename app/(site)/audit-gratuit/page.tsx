@@ -67,7 +67,7 @@ const faq = [
   },
   {
     q: "Quelles plateformes sont couvertes ?",
-    a: "Meta Ads (Facebook et Instagram), Google Ads, TikTok Ads, LinkedIn Ads et Snap Ads, ainsi que votre landing page.",
+    a: "Meta Ads (Facebook et Instagram), Google Ads, TikTok Ads, LinkedIn Ads, Snap Ads et ChatGPT Ads, ainsi que votre landing page.",
   },
 ];
 
