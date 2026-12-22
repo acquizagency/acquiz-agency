@@ -10,7 +10,6 @@ const links = [
   { href: "/audit-gratuit", label: "Audit gratuit" },
   { href: "/blog", label: "Blog" },
   { href: "/a-propos", label: "À propos" },
-  { href: "/contact", label: "Contact" },
 ];
 
 export default function SiteHeader() {
@@ -79,6 +78,17 @@ export default function SiteHeader() {
               {l.label}
             </Link>
           ))}
+          <Link
+            href="/contact"
+            onClick={() => setOpen(false)}
+            aria-current={pathname === "/contact" ? "page" : undefined}
+            style={{ transitionDelay: open ? `${80 + links.length * 45}ms` : "0ms" }}
+            className={`${
+              open ? "translate-y-0 opacity-100" : "-translate-y-2 opacity-0"
+            } mt-2 rounded-full bg-charcoal px-5 py-3 text-center font-semibold text-cream transition-[opacity,transform] duration-500 hover:scale-[1.03] md:mt-0 md:translate-y-0 md:py-2.5 md:opacity-100 md:!delay-0`}
+          >
+            Parler à un expert
+          </Link>
         </nav>
       </div>
     </header>

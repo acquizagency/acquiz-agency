@@ -54,6 +54,34 @@ body {
   animation: page-in 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
+/* Bandeau audit offert */
+@keyframes banner-in {
+  from {
+    opacity: 0;
+    transform: translateY(-100%);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes nudge {
+  50% {
+    transform: translateX(4px);
+  }
+}
+
+.banner-in {
+  animation: banner-in 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .banner-arrow {
+    animation: nudge 1.6s ease-in-out infinite;
+  }
+}
+
 /* FAQ : ouverture progressive (navigateurs récents, sinon fondu du texte) */
 html {
   interpolate-size: allow-keywords;

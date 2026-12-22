@@ -22,7 +22,7 @@ export default function ContactPage() {
       />
       <Breadcrumbs items={[{ name: "Accueil", path: "/" }, { name: "Contact" }]} />
       <h1 className="mt-8 text-center font-display text-4xl font-bold text-charcoal sm:text-5xl">
-        Contactez Acquiz
+        Contactez Acquiz Agency
       </h1>
       <ContactForm />
     </div>

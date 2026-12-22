@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import AuditBanner from "../components/AuditBanner";
 import Hero from "../components/Hero";
 import LogoBar from "../components/LogoBar";
 import Problem from "../components/Problem";
@@ -20,6 +21,7 @@ export const metadata: Metadata = {
 export default function LandingPage() {
   return (
     <main>
+      <AuditBanner href="#contact" />
       <Hero />
       <LogoBar />
       <Problem />

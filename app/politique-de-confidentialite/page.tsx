@@ -23,7 +23,7 @@ export default function PolitiqueDeConfidentialite() {
             Responsable du traitement
           </h2>
           <p className="mt-2">
-            Amin Da Silva, entrepreneur individuel exerçant sous le nom commercial
+            Amin DA SILVA, entrepreneur individuel exerçant sous le nom commercial
             Acquiz Agency, est responsable du traitement des données collectées sur
             ce site.
             <br />
@@ -75,7 +75,7 @@ export default function PolitiqueDeConfidentialite() {
           </h2>
           <p className="mt-2">
             Les données transmises via le formulaire sont reçues uniquement par
-            Amin Da Silva. Elles transitent techniquement par les prestataires
+            Amin DA SILVA. Elles transitent techniquement par les prestataires
             suivants, qui agissent en tant que sous-traitants :
           </p>
           <ul className="mt-2 list-disc pl-5">

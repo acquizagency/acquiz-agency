@@ -21,7 +21,7 @@ export default function MentionsLegales() {
         <section>
           <h2 className="font-display text-lg font-bold text-charcoal">Éditeur du site</h2>
           <p className="mt-2">
-            Le site acquiz.fr est édité par Amin Da Silva, entrepreneur individuel.
+            Le site acquiz.fr est édité par Amin DA SILVA, entrepreneur individuel.
             <br />
             SIRET : 944 620 897 00016
             <br />
@@ -45,7 +45,7 @@ export default function MentionsLegales() {
           <h2 className="font-display text-lg font-bold text-charcoal">
             Directeur de la publication
           </h2>
-          <p className="mt-2">Amin Da Silva</p>
+          <p className="mt-2">Amin DA SILVA</p>
         </section>
 
         <section>

@@ -10,9 +10,9 @@ import { MALT_URL, SITE_EMAIL, SITE_PHONE, SITE_PHONE_HREF } from "../../lib/sit
 const PATH = "/a-propos";
 
 export const metadata: Metadata = buildMetadata({
-  title: "Acquiz : qui sommes-nous ? | Acquiz Agency",
+  title: "Qui sommes-nous ? | Acquiz Agency",
   description:
-    "Acquiz Agency (Acquiz) est une agence de publicité en ligne fondée par Amin Da Silva : Meta Ads, Google Ads, TikTok Ads et landing pages, partout en France.",
+    "Acquiz Agency est une agence de publicité en ligne fondée par Amin DA SILVA : Meta Ads, Google Ads, TikTok Ads et landing pages, partout en France.",
   path: PATH,
 });
 
@@ -29,15 +29,14 @@ export default function AboutPage() {
       <Breadcrumbs items={[{ name: "Accueil", path: "/" }, { name: "À propos" }]} />
 
       <h1 className="mt-6 font-display text-3xl font-bold leading-tight text-charcoal sm:text-4xl">
-        À propos d&apos;Acquiz, l&apos;agence de publicité en ligne
+        À propos d&apos;Acquiz Agency, l&apos;agence de publicité en ligne
       </h1>
 
       <div className="mt-6 space-y-5 font-body text-lg leading-relaxed text-charcoal/80">
         <p>
-          <strong className="font-semibold text-charcoal">Acquiz Agency</strong>, souvent appelée
-          simplement <strong className="font-semibold text-charcoal">Acquiz</strong>, est une agence
+          <strong className="font-semibold text-charcoal">Acquiz Agency</strong>, est une agence
           d&apos;acquisition spécialisée en publicité en ligne et en landing pages. Elle est dirigée par
-          Amin Da Silva, expert en acquisition digitale, et accompagne des entreprises partout en France.
+          Amin DA SILVA, expert en acquisition digitale, et accompagne des entreprises partout en France.
         </p>
         <p>
           Notre métier : transformer un budget publicitaire en contacts qualifiés et en ventes. Nous
@@ -45,7 +44,7 @@ export default function AboutPage() {
           calculé à partir de votre rentabilité.
         </p>
 
-        <h2 className="pt-4 font-display text-2xl font-semibold text-charcoal">Ce que fait Acquiz</h2>
+        <h2 className="pt-4 font-display text-2xl font-semibold text-charcoal">Ce que fait Acquiz Agency</h2>
         <ul className="space-y-2">
           {services.map((s) => (
             <li key={s.slug}>
@@ -68,8 +67,8 @@ export default function AboutPage() {
 
         <h2 className="pt-4 font-display text-2xl font-semibold text-charcoal">Informations sur l&apos;entreprise</h2>
         <ul className="space-y-1 text-base">
-          <li>Nom commercial : Acquiz Agency (Acquiz)</li>
-          <li>Entrepreneur individuel : Amin Da Silva</li>
+          <li>Nom commercial : Acquiz Agency</li>
+          <li>Entrepreneur individuel : Amin DA SILVA</li>
           <li>SIRET : 944 620 897 00016</li>
           <li>Siège : 93010 Bondy, France</li>
           <li>Site officiel : acquiz.fr</li>

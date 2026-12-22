@@ -39,7 +39,7 @@ export default function Home() {
 
       <section className="mx-auto max-w-4xl px-6 py-20 text-center sm:py-28">
         <h1 className="font-display text-4xl font-bold leading-tight text-charcoal sm:text-6xl">
-          Acquiz, agence d&apos;acquisition en publicité en ligne
+          Acquiz Agency, agence d&apos;acquisition en publicité en ligne
         </h1>
         <p className="mx-auto mt-6 max-w-2xl font-body text-lg leading-relaxed text-charcoal/70">
           Nous pilotons vos campagnes Meta Ads, Google Ads, TikTok Ads, LinkedIn Ads, Snap Ads et ChatGPT Ads, et
