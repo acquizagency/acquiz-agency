@@ -134,3 +134,17 @@ def pmax_formats():
 
 def cover_pmax():
     cover("performance-max-google-ads.png", "Google Ads", "Performance Max (PMax) : le guide Google Ads 2027", "PMax", 104)
+
+def chatgpt():
+    cover("chatgpt-ads-france.png", "ChatGPT Ads", "ChatGPT Ads en France : le guide de la publicité 2027", "Ads", 130)
+    img = canvas(520); d = ImageDraw.Draw(img)
+    text(d, (600, 44), "Où s'affiche une publicité ChatGPT Ads (schéma de principe)", f(30, True), CHAR, "mm")
+    rr(d, (500, 95, 1000, 165), 34, fill=CHAR); text(d, (750, 130), "La question de l'utilisateur", f(23, True), CREAM, "mm")
+    rr(d, (200, 190, 1000, 340), 24, fill=CARD, outline=LINE, width=2)
+    text(d, (240, 225), "La réponse de ChatGPT", f(24, True), CHAR, "lm")
+    for i, w in enumerate((700, 640, 520)):
+        rr(d, (240, 258 + i * 24, 240 + w, 270 + i * 24), 6, fill=LINE)
+    rr(d, (200, 365, 1000, 480), 24, fill=WHITE if "WHITE" in globals() else (255, 255, 255), outline=CHAR, width=3)
+    rr(d, (230, 385, 420, 420), 17, fill=CHAR); text(d, (325, 402), "Publicité identifiée", f(17, True), CREAM, "mm")
+    text(d, (240, 450), "Votre titre, votre description et votre image, avec un lien vers votre page", f(21), CHAR, "lm")
+    save(img, "chatgpt-ads-emplacement.png", (1200, 520))

@@ -30,6 +30,134 @@ export type Post = {
 
 export const posts: Post[] = [
   {
+    slug: "chatgpt-ads-france",
+    title: "ChatGPT Ads en France : le guide de la publicité 2027",
+    description:
+      "ChatGPT Ads en France : qui voit les publicités, budget minimum, ciblage, formats, secteurs autorisés et comment lancer une première campagne.",
+    date: "2026-12-22",
+    readingMinutes: 7,
+    image: {
+      src: "/blog/chatgpt-ads-france.png",
+      alt: "Guide ChatGPT Ads en France : la publicité dans ChatGPT",
+      width: 1200,
+      height: 630,
+    },
+    relatedServices: ["google-ads", "meta-ads", "landing-page-cro"],
+    relatedPosts: ["cout-agence-publicite-en-ligne", "budget-publicitaire-debuter-meta-google-ads", "landing-page-ou-site-web-publicite"],
+    faq: [
+      {
+        q: "ChatGPT Ads est-il disponible en France ?",
+        a: "Le centre d'aide d'OpenAI classe la France comme disponible en décembre 2026. L'inscription en libre-service est réservée aux entreprises, entrepreneurs individuels compris, établies dans un pays listé.",
+      },
+      {
+        q: "Combien coûte ChatGPT Ads ?",
+        a: "Les annonces sont vendues aux enchères. OpenAI indique un budget quotidien minimum de 15 € pour les comptes en euros, sans engagement de dépense à l'ouverture du compte.",
+      },
+      {
+        q: "Peut-on payer pour être cité dans les réponses de ChatGPT ?",
+        a: "Non. OpenAI présente les publicités comme distinctes des réponses : elles apparaissent sous la réponse, dans un encart identifié.",
+      },
+      {
+        q: "Qui voit les publicités dans ChatGPT ?",
+        a: "Pas les abonnés Plus, Pro ou Business, ni les comptes identifiés comme appartenant à des mineurs.",
+      },
+    ],
+    content: [
+      {
+        type: "p",
+        text: "ChatGPT Ads est la publicité dans ChatGPT : des annonces identifiées, affichées sous certaines réponses, que les entreprises achètent dans l'Ads Manager d'OpenAI. La plateforme est encore en version bêta. Voici ce qu'il faut savoir avant de tester, d'après la documentation officielle consultée en décembre 2026.",
+      },
+      { type: "h2", text: "ChatGPT Ads est-il disponible en France ?" },
+      {
+        type: "p",
+        text: "Oui : le centre d'aide d'OpenAI classe la France parmi les pays disponibles. L'entreprise qui annonce et qui est facturée doit être établie dans un pays listé. OpenAI mentionne aussi, pour les nouveaux marchés européens, un accès par son équipe commerciale ou par des partenaires : vérifiez ce que propose votre compte à l'inscription.",
+      },
+      { type: "link", before: "Source officielle : ", anchor: "disponibilité de ChatGPT Ads, centre d'aide OpenAI", href: "https://help.openai.com/articles/20001245" },
+      { type: "h2", text: "Où s'affiche la publicité dans ChatGPT ?" },
+      {
+        type: "img",
+        src: "/blog/chatgpt-ads-emplacement.png",
+        alt: "Schéma de l'emplacement d'une publicité ChatGPT Ads : la question de l'utilisateur, puis la réponse de ChatGPT, puis un encart publicitaire identifié placé sous la réponse.",
+        caption: "Schéma de principe : l'annonce apparaît sous la réponse, séparée de celle-ci.",
+        width: 1200,
+        height: 520,
+      },
+      {
+        type: "ul",
+        items: [
+          "Les annonces apparaissent sous les réponses, et sont distinctes de celles-ci.",
+          "Les abonnés Plus, Pro et Business n'en voient pas, ni les comptes identifiés comme appartenant à des mineurs.",
+          "Aucune publicité n'est affichée à côté de contenus sensibles en matière de santé, de droit ou de finance.",
+        ],
+      },
+      { type: "h2", text: "Tarif et budget minimum de ChatGPT Ads" },
+      {
+        type: "table",
+        label: "Objectifs, facturation et budget de ChatGPT Ads",
+        headers: ["Objectif", "Facturation"],
+        rows: [
+          ["Vues", "Au coût pour 1 000 affichages (CPM)"],
+          ["Clics", "Au coût par clic (CPC)"],
+          ["Conversions", "Au clic ou aux 1 000 affichages, avec une optimisation vers la conversion"],
+        ],
+        note: "Budget quotidien minimum : 15 € pour un compte en euros, calculé en moyenne sur 7 jours. Source : centre d'aide OpenAI, décembre 2026.",
+      },
+      {
+        type: "p",
+        text: "Vous ne payez pas à la conversion. Pour démarrer au coût par clic, OpenAI suggère une enchère maximale de 3 à 5 dollars. Ce plancher de 15 € par jour permet de diffuser, pas forcément de conclure : prévoyez assez de clics pour juger si la campagne est rentable.",
+      },
+      { type: "h2", text: "Le ciblage : des indices de contexte, pas des mots-clés" },
+      {
+        type: "p",
+        text: "Vous décrivez à OpenAI les situations dans lesquelles votre offre est pertinente, avec des « context hints ». Ce ne sont ni des mots-clés exacts ni des règles de ciblage, et ils ne garantissent pas l'affichage. Vous pouvez aussi cibler un pays et, selon les disponibilités, des régions, des villes ou des codes postaux.",
+      },
+      {
+        type: "p",
+        text: "Pour les campagnes visant l'Espace économique européen, OpenAI déconseille les audiences personnalisées tant que la personnalisation publicitaire n'y est pas disponible.",
+      },
+      { type: "h2", text: "Formats des annonces" },
+      {
+        type: "table",
+        label: "Spécifications des annonces ChatGPT Ads",
+        headers: ["Élément", "Spécification"],
+        rows: [
+          ["Titre", "50 caractères maximum"],
+          ["Description", "100 caractères maximum"],
+          ["Image carrée", "1:1, 1200 × 1200 px"],
+          ["Image paysage", "16:9, 1200 × 675 px"],
+          ["Carrousel", "4 à 6 images carrées"],
+        ],
+        note: "Source : centre d'aide OpenAI, décembre 2026. Certains formats sont encore en cours de déploiement.",
+      },
+      { type: "h2", text: "Quels secteurs peuvent annoncer ?" },
+      {
+        type: "p",
+        text: "OpenAI limite pour l'instant la publicité principalement aux biens de consommation, aux services locaux, au voyage et aux expériences, ainsi qu'aux produits numériques et à la formation. L'alcool, le tabac, les jeux d'argent, les contenus politiques et les offres d'emploi ou de logement sont notamment exclus. Hors des États-Unis, la santé et le juridique sont généralement interdits, et la finance très encadrée. Les règles changent souvent : lisez la politique publicitaire avant de vous lancer.",
+      },
+      { type: "h2", text: "Comment lancer une première campagne ChatGPT Ads" },
+      {
+        type: "ul",
+        items: [
+          "Vérifier que votre activité est autorisée par la politique publicitaire d'OpenAI",
+          "Créer un compte dans l'Ads Manager (ads.openai.com) au nom de votre entreprise",
+          "Préparer une page de destination claire, rapide et cohérente avec l'annonce",
+          "Mettre en place la mesure des conversions et ajouter des paramètres UTM à vos liens",
+          "Rédiger des indices de contexte précis et plusieurs variantes d'annonces",
+          "Démarrer avec un budget de test, puis juger sur le coût par lead ou par vente",
+        ],
+      },
+      { type: "h2", text: "Faut-il tester ChatGPT Ads maintenant ?" },
+      {
+        type: "p",
+        text: "C'est un canal jeune : peu de recul, des règles qui évoluent et une mesure moins mature que sur Google ou Meta. Il mérite un test limité si votre secteur est autorisé, si vos clients se renseignent avant d'acheter et si vos campagnes principales sont déjà rentables. Sinon, consolidez d'abord vos leviers existants.",
+      },
+      {
+        type: "p",
+        text: "Vous hésitez à y consacrer un budget ? Notre audit gratuit fait le point sur vos campagnes actuelles et sur la place que ChatGPT Ads pourrait y prendre.",
+      },
+    ],
+  },
+  {
     slug: "roas-calcul-objectif",
     title: "ROAS : comment le calculer et quel objectif viser ?",
     description:

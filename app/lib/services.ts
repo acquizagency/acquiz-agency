@@ -79,7 +79,7 @@ export const services: ServicePageData[] = [
       },
     ],
     relatedServices: ["google-ads", "landing-page-cro"],
-    relatedPosts: ["tarif-publicite-facebook-instagram", "pixel-meta-api-conversions-tracking", "publicites-facebook-ne-convertissent-pas", "meta-ads-ou-google-ads", "cout-agence-publicite-en-ligne"],
+    relatedPosts: ["chatgpt-ads-france", "tarif-publicite-facebook-instagram", "pixel-meta-api-conversions-tracking", "publicites-facebook-ne-convertissent-pas", "meta-ads-ou-google-ads", "cout-agence-publicite-en-ligne"],
   },
   {
     slug: "google-ads",
@@ -144,7 +144,7 @@ export const services: ServicePageData[] = [
       },
     ],
     relatedServices: ["meta-ads", "landing-page-cro"],
-    relatedPosts: ["tarif-google-ads", "cout-agence-publicite-en-ligne", "erreurs-google-ads-budget", "performance-max-google-ads", "meta-ads-ou-google-ads", "budget-publicitaire-debuter-meta-google-ads"],
+    relatedPosts: ["chatgpt-ads-france", "tarif-google-ads", "cout-agence-publicite-en-ligne", "erreurs-google-ads-budget", "performance-max-google-ads", "meta-ads-ou-google-ads", "budget-publicitaire-debuter-meta-google-ads"],
   },
   {
     slug: "tiktok-ads",
