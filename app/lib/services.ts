@@ -96,6 +96,12 @@ export const services: ServicePageData[] = [
       "Avec Google Ads, vous apparaissez au moment précis où un prospect exprime un besoin : c'est le levier d'intention par excellence. Mais un compte mal structuré consomme un budget très vite. Nous construisons des campagnes Search, Shopping, Performance Max et YouTube qui capturent la demande existante et protègent votre budget.",
     blocks: [
       {
+        title: "Campagnes Performance Max (PMax)",
+        paragraphs: [
+          "Nous créons et pilotons vos campagnes Performance Max : suivi des conversions vérifié, groupes d'assets par offre, visuels et vidéos, exclusion de la marque et lecture des performances canal par canal.",
+        ],
+      },
+      {
         title: "Ce que nous prenons en charge",
         bullets: [
           "Campagnes Search : recherche de mots-clés, structure en groupes d'annonces, annonces responsives et extensions",

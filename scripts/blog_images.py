@@ -119,3 +119,18 @@ def covers_satellites():
     cover("tarif-publicite-facebook-instagram.png", "Meta Ads", "Tarif publicité Facebook et Instagram en 2027", "CPM", 130)
     cover("publicite-snapchat-guide.png", "Snapchat", "Publicité Snapchat : comment lancer vos SnapAds", "9:16", 120)
     cover("meta-ads-vs-google-ads-ecommerce.png", "E-commerce", "Meta Ads vs Google Ads en e-commerce : que choisir ?", "vs", 150)
+
+def pmax_formats():
+    img = canvas(520); d = ImageDraw.Draw(img)
+    text(d, (600, 44), "Visuels Performance Max : les trois formats d'images", f(30, True), CHAR, "mm")
+    # (x, largeur, hauteur, titre, ratio, taille)
+    items = [(60, 516, 270, "Paysage", "1,91:1", "1200 × 628 px"), (616, 270, 270, "Carré", "1:1", "1200 × 1200 px"), (926, 214, 268, "Vertical", "4:5", "960 × 1200 px")]
+    for i, (x, w, h, t, ratio, size) in enumerate(items):
+        dark = i == 0; tc = CREAM if dark else CHAR
+        rr(d, (x, 100, x + w, 100 + h), 22, fill=CHAR if dark else CARD, outline=None if dark else LINE, width=2)
+        text(d, (x + w / 2, 100 + h / 2), ratio, f(46, True), tc, "mm")
+        text(d, (x + w / 2, 420), t, f(26, True), CHAR, "mm"); text(d, (x + w / 2, 455), size, f(21), SOFT, "mm")
+    save(img, "performance-max-formats-visuels.png", (1200, 520))
+
+def cover_pmax():
+    cover("performance-max-google-ads.png", "Google Ads", "Performance Max (PMax) : le guide Google Ads 2027", "PMax", 104)
