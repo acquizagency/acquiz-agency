@@ -95,9 +95,13 @@ export default function ServicesHub() {
         <p className="mt-5 font-body leading-relaxed text-charcoal/75">
           Pas sûr de la plateforme à privilégier ? Lisez notre comparatif{" "}
           <Link href="/blog/meta-ads-ou-google-ads" className="underline underline-offset-4 hover:text-charcoal">
-            Meta Ads ou Google Ads
+            Meta Ads vs Google Ads
           </Link>
-          , ou{" "}
+          , consultez les{" "}
+          <Link href="/blog/cout-agence-publicite-en-ligne" className="underline underline-offset-4 hover:text-charcoal">
+            tarifs de la publicité en ligne
+          </Link>
+          {" "}ou{" "}
           <Link href="/audit-gratuit" className="underline underline-offset-4 hover:text-charcoal">
             demandez un audit gratuit
           </Link>

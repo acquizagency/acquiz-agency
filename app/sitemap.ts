@@ -11,7 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: absoluteUrl("/services"), lastModified: LAST_MODIFIED, changeFrequency: "monthly", priority: 0.8 },
     ...services.map((s) => ({
       url: absoluteUrl(`/services/${s.slug}`),
-      lastModified: LAST_MODIFIED,
+      lastModified: s.slug === "snap-ads" ? new Date("2026-12-22") : LAST_MODIFIED,
       changeFrequency: "monthly" as const,
       priority: 0.8,
     })),
@@ -20,7 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: absoluteUrl("/blog"), lastModified: LAST_MODIFIED, changeFrequency: "weekly", priority: 0.6 },
     ...posts.map((p) => ({
       url: absoluteUrl(`/blog/${p.slug}`),
-      lastModified: new Date(p.date),
+      lastModified: new Date(p.updated ?? p.date),
       changeFrequency: "yearly" as const,
       priority: 0.6,
     })),

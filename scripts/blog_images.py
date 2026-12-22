@@ -108,3 +108,8 @@ if __name__ == "__main__":
     cover("tiktok-ads-premiere-campagne.png", "TikTok Ads", "TikTok Ads : comment réussir sa première campagne", "9:16", 120)
     cover("linkedin-ads-b2b-guide.png", "LinkedIn Ads", "LinkedIn Ads en B2B : formats, ciblage et erreurs", "B2B", 130)
     pmax(); tiktok(); linkedin()
+
+# ---------- Couvertures mises à jour le 22/12/2026 ----------
+def covers_requetes():
+    cover("cout-agence-publicite-en-ligne.png", "Tarifs", "Tarif publicité en ligne : combien ça coûte en 2027 ?", "€", 230)
+    cover("meta-ads-ou-google-ads.png", "Comparatif", "Meta Ads vs Google Ads : lequel choisir en 2027 ?", "vs", 150)

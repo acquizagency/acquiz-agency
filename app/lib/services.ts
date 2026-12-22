@@ -138,7 +138,7 @@ export const services: ServicePageData[] = [
       },
     ],
     relatedServices: ["meta-ads", "landing-page-cro"],
-    relatedPosts: ["erreurs-google-ads-budget", "performance-max-google-ads", "meta-ads-ou-google-ads", "budget-publicitaire-debuter-meta-google-ads"],
+    relatedPosts: ["cout-agence-publicite-en-ligne", "erreurs-google-ads-budget", "performance-max-google-ads", "meta-ads-ou-google-ads", "budget-publicitaire-debuter-meta-google-ads"],
   },
   {
     slug: "tiktok-ads",
@@ -261,13 +261,46 @@ export const services: ServicePageData[] = [
       "Formats immersifs et créas vidéo natives pour toucher une audience jeune et mobile.",
     logo: "/platform-logos/snapchat.png",
     badgeClassName: "bg-[#FFFC00]",
-    metaTitle: "Agence Snapchat Ads (Snap Ads) | Acquiz Agency",
+    metaTitle: "Snap Ads (SnapAds) : agence Snapchat Ads | Acquiz Agency",
     metaDescription:
-      "Campagnes Snapchat Ads : formats immersifs, créas vidéo natives et audience jeune et mobile, avec un suivi fiable. Audit gratuit sous 24h.",
-    h1: "Agence Snapchat Ads : atteignez une audience jeune et mobile",
+      "Snap Ads (SnapAds) : formats Snapchat, budget minimum et mise en place d'une campagne rentable avec une agence. Audit gratuit sous 24h.",
+    h1: "Snap Ads : agence Snapchat Ads pour toucher une audience jeune",
     intro:
       "Snapchat touche une audience jeune, très présente sur mobile, qui consomme du contenu vidéo plein écran. Encore sous-exploitée par de nombreuses marques, elle peut offrir des coûts d'acquisition compétitifs, à condition d'adapter ses créas au format.",
     blocks: [
+      {
+        title: "Snap Ads (SnapAds) : de quoi s'agit-il ?",
+        paragraphs: [
+          "Snap Ads, parfois écrit SnapAds, désigne la publicité sur Snapchat. Les annonces s'affichent en plein écran vertical, entre les contenus et les stories, et renvoient vers votre site, votre application ou votre formulaire. Vous les créez et les pilotez dans Snapchat Ads Manager, avec votre propre budget.",
+        ],
+      },
+      {
+        title: "Les formats publicitaires Snapchat",
+        bullets: [
+          "Publicité image ou vidéo unique (Single Image or Video Ads) : le format de base, en plein écran",
+          "Story Ads : une série de contenus sponsorisés dans la section Découvrir",
+          "Collection Ads : une vidéo ou une image accompagnée de vignettes de produits",
+          "Sponsored Snaps : un Snap sponsorisé reçu dans l'onglet de discussion",
+          "Commercials : des vidéos non désactivables dans des contenus sélectionnés",
+          "Lenses et filtres en réalité augmentée : des expériences que les utilisateurs appliquent à leurs photos",
+        ],
+      },
+      {
+        title: "Combien coûte Snap Ads ?",
+        paragraphs: [
+          "Snapchat fonctionne aux enchères : il n'y a pas de tarif fixe. Selon la page tarifs officielle de Snapchat, la dépense minimale est de 5 $ par jour, et la plateforme recommande plutôt 20 à 50 $ par jour.",
+          "Pour juger la rentabilité d'une campagne, nous recommandons au minimum 1 000 € par mois de budget publicitaire, auxquels s'ajoutent les frais de gestion si vous nous la confiez.",
+        ],
+      },
+      {
+        title: "Lancer une campagne Snap Ads en 4 étapes",
+        bullets: [
+          "Installer le Snap Pixel et, idéalement, l'API de conversions, puis vérifier les événements",
+          "Choisir un objectif lié à votre résultat : ventes, leads ou installations d'application",
+          "Produire plusieurs vidéos verticales avec une accroche dès les premières secondes",
+          "Laisser la campagne apprendre, puis couper les créas faibles et renouveler les autres",
+        ],
+      },
       {
         title: "Ce que nous prenons en charge",
         bullets: [
@@ -294,6 +327,14 @@ export const services: ServicePageData[] = [
     ],
     faq: [
       {
+        q: "Combien coûte une publicité SnapAds ?",
+        a: "Il n'y a pas de tarif fixe. La dépense minimale annoncée par Snapchat est de 5 $ par jour, avec une recommandation de 20 à 50 $ par jour.",
+      },
+      {
+        q: "Quelle différence entre Snap Ads et Snapchat Ads ?",
+        a: "Les deux expressions désignent la publicité sur Snapchat. Au sens strict, Snap Ad désigne aussi le format image ou vidéo plein écran.",
+      },
+      {
         q: "Snapchat Ads est-il pertinent pour mon activité ?",
         a: "Surtout si votre cible est composée de jeunes adultes et que votre offre se prête à une présentation visuelle et mobile. Pour une cible plus âgée ou très B2B, d'autres plateformes seront plus adaptées.",
       },
@@ -307,7 +348,7 @@ export const services: ServicePageData[] = [
       },
     ],
     relatedServices: ["tiktok-ads", "meta-ads"],
-    relatedPosts: ["tiktok-ads-premiere-campagne", "budget-publicitaire-debuter-meta-google-ads", "roas-calcul-objectif"],
+    relatedPosts: ["cout-agence-publicite-en-ligne", "tiktok-ads-premiere-campagne", "budget-publicitaire-debuter-meta-google-ads", "roas-calcul-objectif"],
   },
   {
     slug: "landing-page-cro",

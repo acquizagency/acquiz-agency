@@ -49,7 +49,7 @@ export default function PostPage({ params }: { params: { slug: string } }) {
     headline: p.title,
     description: p.description,
     datePublished: p.date,
-    dateModified: p.date,
+    dateModified: p.updated ?? p.date,
     inLanguage: "fr-FR",
     mainEntityOfPage: absoluteUrl(path),
     image: [
@@ -82,6 +82,11 @@ export default function PostPage({ params }: { params: { slug: string } }) {
 
       <p className="mt-6 font-body text-sm text-charcoal/60">
         <time dateTime={p.date}>{formatPostDate(p.date)}</time> · {p.readingMinutes} min de lecture
+        {p.updated && (
+          <>
+            {" "}· mis à jour le <time dateTime={p.updated}>{formatPostDate(p.updated)}</time>
+          </>
+        )}
       </p>
       <h1 className="mt-3 font-display text-3xl font-bold leading-tight text-charcoal sm:text-4xl">
         {p.title}
@@ -135,9 +140,70 @@ export default function PostPage({ params }: { params: { slug: string } }) {
                 )}
               </figure>
             );
+          if (b.type === "table")
+            return (
+              <figure key={i} className="my-8">
+                <div className="overflow-x-auto rounded-2xl border border-charcoal/10 bg-white/60">
+                  <table className="w-full min-w-[520px] text-left text-base">
+                    <caption className="sr-only">{b.label}</caption>
+                    <thead>
+                      <tr className="bg-charcoal text-cream">
+                        {b.headers.map((h) => (
+                          <th key={h} scope="col" className="px-4 py-3 font-display font-semibold">
+                            {h}
+                          </th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {b.rows.map((r) => (
+                        <tr key={r.join("|")} className="border-t border-charcoal/10 align-top">
+                          {r.map((c, j) => (
+                            <td key={j} className={`px-4 py-3 ${j === 0 ? "font-semibold text-charcoal" : ""}`}>
+                              {c}
+                            </td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+                {b.note && <figcaption className="mt-3 text-sm text-charcoal/60">{b.note}</figcaption>}
+              </figure>
+            );
           return <p key={i}>{b.text}</p>;
         })}
       </div>
+
+      {p.faq && (
+        <section className="mt-14">
+          <JsonLd
+            data={{
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              mainEntity: p.faq.map((f) => ({
+                "@type": "Question",
+                name: f.q,
+                acceptedAnswer: { "@type": "Answer", text: f.a },
+              })),
+            }}
+          />
+          <h2 className="font-display text-2xl font-semibold text-charcoal">Questions fréquentes</h2>
+          <div className="mt-6 divide-y divide-charcoal/10 rounded-3xl border border-charcoal/10 bg-white/60">
+            {p.faq.map((f) => (
+              <details key={f.q} className="group px-6 py-4">
+                <summary className="cursor-pointer list-none font-display font-semibold text-charcoal">
+                  <span className="flex items-center justify-between gap-4">
+                    {f.q}
+                    <span aria-hidden="true" className="transition-transform group-open:rotate-45">+</span>
+                  </span>
+                </summary>
+                <p className="mt-3 font-body leading-relaxed text-charcoal/75">{f.a}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+      )}
 
       <div className="mt-14">
         <CtaBand />

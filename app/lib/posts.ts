@@ -10,13 +10,16 @@ export type PostBlock =
   | { type: "h2"; text: string }
   | { type: "p"; text: string }
   | { type: "ul"; items: string[] }
-  | ({ type: "img" } & PostImage);
+  | ({ type: "img" } & PostImage)
+  | { type: "table"; label: string; headers: string[]; rows: string[][]; note?: string };
 
 export type Post = {
   slug: string;
   title: string;
   description: string;
   date: string; // ISO yyyy-mm-dd
+  updated?: string; // ISO, dernière mise à jour importante
+  faq?: { q: string; a: string }[];
   readingMinutes: number;
   image: PostImage;
   relatedServices: string[];
@@ -121,19 +124,34 @@ export const posts: Post[] = [
   },
   {
     slug: "meta-ads-ou-google-ads",
-    title: "Meta Ads ou Google Ads : par où commencer ?",
+    title: "Meta Ads vs Google Ads : lequel choisir en 2027 ?",
     description:
-      "Google capte la demande existante, Meta la crée. Comparez les deux plateformes et choisissez celle qui convient à votre activité et à votre budget.",
+      "Meta Ads vs Google Ads : comparatif des coûts, du ciblage et des formats pour choisir la plateforme adaptée à votre activité et à votre budget.",
     date: "2026-11-11",
-    readingMinutes: 4,
+    updated: "2026-12-22",
+    readingMinutes: 7,
     image: {
       src: "/blog/meta-ads-ou-google-ads.png",
-      alt: "Visuel de l'article comparant Meta Ads et Google Ads pour choisir par où commencer",
+      alt: "Meta Ads vs Google Ads : comparatif pour choisir sa plateforme publicitaire",
       width: 1200,
       height: 630,
     },
     relatedServices: ["meta-ads", "google-ads"],
     relatedPosts: ["budget-publicitaire-debuter-meta-google-ads", "performance-max-google-ads", "cout-agence-publicite-en-ligne"],
+    faq: [
+      {
+        q: "Meta Ads ou Google Ads : lequel est le plus rentable ?",
+        a: "Cela dépend de votre offre. Si vos clients cherchent déjà votre service sur Google, Google Ads est souvent le premier levier. Si votre produit se découvre visuellement, Meta Ads est généralement plus adapté. Seul un test chiffré permet de trancher.",
+      },
+      {
+        q: "Peut-on utiliser Meta Ads et Google Ads en même temps ?",
+        a: "Oui, les deux sont complémentaires : Meta fait découvrir votre offre, Google capte les personnes qui la recherchent ensuite. Avec un budget limité, commencez par une seule plateforme.",
+      },
+      {
+        q: "Quel budget prévoir pour chaque plateforme ?",
+        a: "Nous recommandons au minimum 1 000 € par mois et par plateforme pour que les algorithmes disposent d'assez de données.",
+      },
+    ],
     content: [
       {
         type: "p",
@@ -147,6 +165,22 @@ export const posts: Post[] = [
         width: 1200,
         height: 470,
       },
+      { type: "h2", text: "Meta Ads vs Google Ads : le comparatif" },
+      {
+        type: "table",
+        label: "Comparatif Meta Ads et Google Ads",
+        headers: ["Critère", "Meta Ads", "Google Ads"],
+        rows: [
+          ["Logique", "Créer la demande", "Capter la demande"],
+          ["Où", "Facebook, Instagram, Messenger", "Recherche, YouTube, Display, Gmail, Maps"],
+          ["Ciblage", "Profil, centres d'intérêt, audiences similaires", "Mots-clés et intention de recherche, audiences"],
+          ["Ce qui fait la différence", "La qualité des visuels et vidéos", "Les mots-clés, les annonces et la page d'arrivée"],
+          ["Coût médian en France", "3,40 € pour 1 000 affichages", "0,58 € par clic"],
+          ["Point fort", "Faire découvrir une offre", "Toucher un besoin déjà exprimé"],
+          ["Limite", "Audience pas toujours prête à acheter", "Volume limité aux recherches existantes"],
+        ],
+        note: "Coûts médians : observatoire Talyco, juillet 2026. Les deux indicateurs ne se comparent pas directement (affichages d'un côté, clics de l'autre).",
+      },
       { type: "h2", text: "Google Ads : capter une intention d'achat" },
       {
         type: "p",
@@ -157,7 +191,12 @@ export const posts: Post[] = [
         type: "p",
         text: "Sur Facebook et Instagram, les utilisateurs ne cherchent pas votre produit : ils font défiler leur fil. Votre publicité doit capter l'attention et donner envie. Le volume potentiel est plus vaste, mais le résultat repose davantage sur la qualité des créas et du message.",
       },
-      { type: "h2", text: "Comment choisir ?" },
+      { type: "h2", text: "Meta Ads est-il moins cher que Google Ads ?" },
+      {
+        type: "p",
+        text: "Souvent au clic ou à l'affichage, mais ce n'est pas la bonne question. Un visiteur venu de Google cherchait déjà une solution, alors qu'un visiteur venu de Meta découvre votre offre. Un clic plus cher peut donc donner un client moins cher. Comparez le coût par lead ou par vente, rapporté à votre marge.",
+      },
+      { type: "h2", text: "Comment choisir entre Meta Ads et Google Ads ?" },
       {
         type: "ul",
         items: [
@@ -255,28 +294,70 @@ export const posts: Post[] = [
   },
   {
     slug: "cout-agence-publicite-en-ligne",
-    title: "Combien coûte une agence de publicité en ligne ?",
+    title: "Tarif publicité en ligne : combien ça coûte en 2027 ?",
     description:
-      "Forfait, pourcentage du budget ou mixte : comprenez comment les agences facturent Meta Ads et Google Ads, et ce qu'il faut vérifier avant de signer.",
+      "Tarif et coût de la publicité en ligne en France : CPC, CPM, coût par lead, budget média et frais de gestion, avec des repères chiffrés.",
     date: "2026-11-17",
-    readingMinutes: 5,
+    updated: "2026-12-22",
+    readingMinutes: 7,
     image: {
       src: "/blog/cout-agence-publicite-en-ligne.png",
-      alt: "Visuel de l'article sur le coût d'une agence de publicité en ligne et ses modèles de tarification",
+      alt: "Tarif et coût de la publicité en ligne : repères Google Ads et Meta Ads",
       width: 1200,
       height: 630,
     },
     relatedServices: ["meta-ads", "google-ads"],
     relatedPosts: ["budget-publicitaire-debuter-meta-google-ads", "agence-ou-freelance-publicite-en-ligne"],
+    faq: [
+      {
+        q: "Quel est le tarif d'une publicité en ligne ?",
+        a: "Il n'y a pas de tarif fixe : vous définissez un budget et payez au clic ou à l'affichage. En France, l'observatoire Talyco relève en 2026 un coût médian de 0,58 € par clic sur Google Ads et de 3,40 € pour 1 000 affichages sur Meta.",
+      },
+      {
+        q: "Quel budget minimum pour faire de la publicité en ligne ?",
+        a: "Techniquement, quelques euros par jour suffisent pour diffuser. Pour obtenir assez de données et juger la rentabilité, nous recommandons au minimum 1 000 € par mois et par plateforme.",
+      },
+      {
+        q: "Qu'est-ce qui fait varier le coût de la publicité en ligne ?",
+        a: "La concurrence dans votre secteur, le ciblage, la qualité de vos annonces et de votre page d'arrivée, la saison et l'objectif choisi.",
+      },
+    ],
     content: [
       {
         type: "p",
-        text: "« Combien ça coûte ? » est la première question que se pose toute entreprise qui veut déléguer sa publicité en ligne. La réponse dépend moins d'un tarif unique que de la façon dont l'agence facture. Voici les modèles les plus courants, ce qui fait varier le prix et les points à vérifier avant de s'engager.",
+        text: "Le tarif de la publicité en ligne n'est pas un prix fixe : sur Google, Meta ou Snapchat, vous fixez votre budget et vous payez selon les clics ou les affichages obtenus. Le coût total additionne ce budget média et, si vous déléguez, les frais de gestion. Voici des repères chiffrés pour estimer le vôtre.",
       },
-      { type: "h2", text: "Deux budgets à ne pas confondre" },
+      { type: "h2", text: "Tarif de la publicité en ligne : les repères en France" },
+      {
+        type: "table",
+        label: "Coûts médians de la publicité en ligne en France",
+        headers: ["Plateforme", "Indicateur", "Coût médian observé"],
+        rows: [
+          ["Meta Ads (Facebook, Instagram)", "Coût pour 1 000 affichages (CPM)", "3,40 €"],
+          ["Google Ads, tous formats", "Coût par clic (CPC)", "0,58 €"],
+          ["Google Ads, Réseau de Recherche", "Coût par clic (CPC)", "1,14 €"],
+          ["Google Ads, tous formats", "Coût par lead (CPL)", "20 €"],
+        ],
+        note: "Source : observatoire Talyco, publié en juillet 2026 (environ 460 000 € de budgets d'annonceurs français sur 12 mois, comptes gérés par Talyco). Ces médianes sont des repères : votre secteur, votre ciblage et vos annonces peuvent donner des coûts très différents.",
+      },
+      { type: "h2", text: "CPC, CPM, CPL : comment se calcule le coût" },
+      {
+        type: "ul",
+        items: [
+          "CPC (coût par clic) : ce que vous payez quand un internaute clique. C'est la logique principale des annonces sur la Recherche Google.",
+          "CPM (coût pour mille) : le prix de 1 000 affichages. C'est la base de la diffusion sur Meta et les réseaux sociaux.",
+          "CPL ou CPA (coût par lead ou par acquisition) : ce que vous coûte réellement un contact ou une vente. C'est l'indicateur à comparer à votre marge.",
+        ],
+      },
+      { type: "h2", text: "Que permet un budget de 1 000 € ?" },
       {
         type: "p",
-        text: "Le budget média est l'argent que vous dépensez directement auprès des plateformes (Meta, Google, TikTok…). Il est facturé par la plateforme, pas par l'agence. Les honoraires rémunèrent le travail de l'agence : stratégie, création, pilotage, optimisation et reporting. Quand on compare des offres, il faut toujours séparer ces deux lignes.",
+        text: "Un calcul simple à partir des médianes ci-dessus : à 1,14 € le clic, 1 000 € sur la Recherche Google représentent environ 870 clics. À 3,40 € les 1 000 affichages, 1 000 € sur Meta représentent environ 290 000 affichages. Ce sont des ordres de grandeur, pas une promesse de résultat : ce qui compte ensuite, c'est la part de ces visiteurs qui devient cliente.",
+      },
+      { type: "h2", text: "Coût total : budget média et frais de gestion" },
+      {
+        type: "p",
+        text: "Le budget média est payé directement à la plateforme (Google, Meta, TikTok, Snapchat). Les honoraires rémunèrent l'agence ou le freelance : stratégie, créas, pilotage, optimisation et reporting. Quand vous comparez des offres, séparez toujours ces deux lignes.",
       },
       { type: "h2", text: "Les trois modèles de tarification" },
       {
