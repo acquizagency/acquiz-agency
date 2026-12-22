@@ -79,7 +79,7 @@ export const services: ServicePageData[] = [
       },
     ],
     relatedServices: ["google-ads", "landing-page-cro"],
-    relatedPosts: ["pixel-meta-api-conversions-tracking", "publicites-facebook-ne-convertissent-pas", "meta-ads-ou-google-ads", "cout-agence-publicite-en-ligne"],
+    relatedPosts: ["tarif-publicite-facebook-instagram", "pixel-meta-api-conversions-tracking", "publicites-facebook-ne-convertissent-pas", "meta-ads-ou-google-ads", "cout-agence-publicite-en-ligne"],
   },
   {
     slug: "google-ads",
@@ -138,7 +138,7 @@ export const services: ServicePageData[] = [
       },
     ],
     relatedServices: ["meta-ads", "landing-page-cro"],
-    relatedPosts: ["cout-agence-publicite-en-ligne", "erreurs-google-ads-budget", "performance-max-google-ads", "meta-ads-ou-google-ads", "budget-publicitaire-debuter-meta-google-ads"],
+    relatedPosts: ["tarif-google-ads", "cout-agence-publicite-en-ligne", "erreurs-google-ads-budget", "performance-max-google-ads", "meta-ads-ou-google-ads", "budget-publicitaire-debuter-meta-google-ads"],
   },
   {
     slug: "tiktok-ads",
@@ -348,7 +348,7 @@ export const services: ServicePageData[] = [
       },
     ],
     relatedServices: ["tiktok-ads", "meta-ads"],
-    relatedPosts: ["cout-agence-publicite-en-ligne", "tiktok-ads-premiere-campagne", "budget-publicitaire-debuter-meta-google-ads", "roas-calcul-objectif"],
+    relatedPosts: ["publicite-snapchat-guide", "cout-agence-publicite-en-ligne", "tiktok-ads-premiere-campagne", "budget-publicitaire-debuter-meta-google-ads", "roas-calcul-objectif"],
   },
   {
     slug: "landing-page-cro",

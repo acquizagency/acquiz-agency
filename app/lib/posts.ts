@@ -10,6 +10,7 @@ export type PostBlock =
   | { type: "h2"; text: string }
   | { type: "p"; text: string }
   | { type: "ul"; items: string[] }
+  | { type: "link"; before: string; anchor: string; href: string }
   | ({ type: "img" } & PostImage)
   | { type: "table"; label: string; headers: string[]; rows: string[][]; note?: string };
 
@@ -137,7 +138,7 @@ export const posts: Post[] = [
       height: 630,
     },
     relatedServices: ["meta-ads", "google-ads"],
-    relatedPosts: ["budget-publicitaire-debuter-meta-google-ads", "performance-max-google-ads", "cout-agence-publicite-en-ligne"],
+    relatedPosts: ["meta-ads-vs-google-ads-ecommerce", "budget-publicitaire-debuter-meta-google-ads", "performance-max-google-ads", "cout-agence-publicite-en-ligne"],
     faq: [
       {
         q: "Meta Ads ou Google Ads : lequel est le plus rentable ?",
@@ -224,6 +225,7 @@ export const posts: Post[] = [
         type: "p",
         text: "Si vous hésitez, un audit gratuit permet de définir quelle plateforme prioriser selon votre activité, votre marge et votre budget.",
       },
+      { type: "link", before: "Vous vendez en ligne ? Lisez ", anchor: "Meta Ads vs Google Ads en e-commerce", href: "/blog/meta-ads-vs-google-ads-ecommerce" },
     ],
   },
   {
@@ -307,7 +309,7 @@ export const posts: Post[] = [
       height: 630,
     },
     relatedServices: ["meta-ads", "google-ads"],
-    relatedPosts: ["budget-publicitaire-debuter-meta-google-ads", "agence-ou-freelance-publicite-en-ligne"],
+    relatedPosts: ["tarif-google-ads", "tarif-publicite-facebook-instagram", "budget-publicitaire-debuter-meta-google-ads", "agence-ou-freelance-publicite-en-ligne"],
     faq: [
       {
         q: "Quel est le tarif d'une publicité en ligne ?",
@@ -430,6 +432,8 @@ export const posts: Post[] = [
         type: "p",
         text: "Pour obtenir une estimation adaptée à votre situation, demandez un audit gratuit : nous analysons votre activité, votre budget et vos objectifs, puis nous vous présentons un plan et un cadre tarifaire clairs.",
       },
+      { type: "link", before: "Détail par plateforme : ", anchor: "tarif Google Ads", href: "/blog/tarif-google-ads" },
+      { type: "link", before: "Et pour les réseaux sociaux : ", anchor: "tarif publicité Facebook et Instagram", href: "/blog/tarif-publicite-facebook-instagram" },
     ],
   },
   {
@@ -1143,6 +1147,288 @@ export const posts: Post[] = [
       {
         type: "p",
         text: "Vous visez des décideurs B2B ? Notre audit gratuit vous aide à déterminer si LinkedIn Ads est le bon levier pour votre offre et comment le structurer.",
+      },
+    ],
+  },
+  {
+    slug: "tarif-google-ads",
+    title: "Tarif Google Ads : combien coûte un clic en 2027 ?",
+    description:
+      "Tarif Google Ads : coût par clic, coût par lead, budget quotidien et frais de gestion. Des repères chiffrés pour estimer votre campagne.",
+    date: "2026-12-22",
+    readingMinutes: 5,
+    image: {
+      src: "/blog/tarif-google-ads.png",
+      alt: "Tarif Google Ads : coût par clic, coût par lead et budget à prévoir",
+      width: 1200,
+      height: 630,
+    },
+    relatedServices: ["google-ads", "landing-page-cro"],
+    relatedPosts: ["cout-agence-publicite-en-ligne", "erreurs-google-ads-budget", "performance-max-google-ads"],
+    faq: [
+      {
+        q: "Combien coûte un clic sur Google Ads ?",
+        a: "Il n'y a pas de prix fixe, le clic est attribué aux enchères. L'observatoire Talyco relève en 2026 un coût par clic médian de 1,14 € sur le Réseau de Recherche en France, avec de forts écarts selon les secteurs.",
+      },
+      {
+        q: "Y a-t-il un budget minimum sur Google Ads ?",
+        a: "Google n'impose pas de budget minimum élevé : vous fixez un budget quotidien. Pour obtenir des résultats exploitables, nous recommandons au minimum 1 000 € par mois.",
+      },
+      {
+        q: "Peut-on dépasser son budget quotidien ?",
+        a: "Oui, certains jours Google peut dépenser jusqu'à deux fois le budget quotidien moyen, mais il ne facture pas plus de 30,4 fois ce budget sur un mois.",
+      },
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Le tarif Google Ads dépend de vous et de vos concurrents : vous fixez un budget, puis chaque clic est attribué aux enchères. Voici les repères à connaître pour estimer le coût d'une campagne avant de la lancer.",
+      },
+      { type: "h2", text: "Combien coûte un clic ou un lead sur Google Ads ?" },
+      {
+        type: "table",
+        label: "Coûts médians Google Ads en France",
+        headers: ["Type de diffusion", "Coût par clic", "Coût par lead"],
+        rows: [
+          ["Tous formats", "0,58 €", "20 €"],
+          ["Réseau de Recherche", "1,14 €", "23,80 €"],
+          ["Performance Max", "0,22 €", "8,30 €"],
+        ],
+        note: "Source : observatoire Talyco, juillet 2026 (médianes, annonceurs français dont Talyco gère les comptes). Un lead moins cher n'est pas forcément un meilleur lead : vérifiez combien deviennent clients.",
+      },
+      { type: "h2", text: "Ce qui fait monter ou baisser le prix du clic" },
+      {
+        type: "ul",
+        items: [
+          "La concurrence sur vos mots-clés : certains secteurs, comme la finance ou le juridique, sont bien plus chers que la moyenne.",
+          "La qualité de vos annonces et de votre page d'arrivée, mesurée par le niveau de qualité.",
+          "La zone géographique, les horaires et les appareils ciblés.",
+          "La stratégie d'enchères et le type de correspondance des mots-clés.",
+        ],
+      },
+      { type: "h2", text: "Comment estimer votre budget Google Ads" },
+      {
+        type: "p",
+        text: "Partez du nombre de contacts voulus. Si vous visez 40 leads par mois avec un coût par lead de 25 €, il faut prévoir environ 1 000 € de budget média. Vérifiez ensuite que ce coût par lead reste rentable au vu de votre marge et de votre taux de transformation.",
+      },
+      {
+        type: "p",
+        text: "Le Planificateur de mots-clés, dans Google Ads, donne aussi des fourchettes d'enchères pour vos propres mots-clés : c'est le meilleur point de départ avant un test réel.",
+      },
+      { type: "h2", text: "Les frais de gestion en plus du budget" },
+      {
+        type: "p",
+        text: "Le budget média est payé à Google. Si vous confiez le compte à une agence ou à un freelance, ses honoraires s'ajoutent.",
+      },
+      {
+        type: "link",
+        before: "Pour le détail des modèles de facturation, consultez notre guide : ",
+        anchor: "tarif de la publicité en ligne",
+        href: "/blog/cout-agence-publicite-en-ligne",
+      },
+    ],
+  },
+  {
+    slug: "tarif-publicite-facebook-instagram",
+    title: "Tarif publicité Facebook et Instagram en 2027",
+    description:
+      "Tarif d'une publicité Facebook et Instagram : CPM, coût par clic, prix selon l'emplacement et budget à prévoir pour vos campagnes Meta Ads.",
+    date: "2026-12-22",
+    readingMinutes: 5,
+    image: {
+      src: "/blog/tarif-publicite-facebook-instagram.png",
+      alt: "Tarif de la publicité Facebook et Instagram : coût des campagnes Meta Ads",
+      width: 1200,
+      height: 630,
+    },
+    relatedServices: ["meta-ads", "landing-page-cro"],
+    relatedPosts: ["cout-agence-publicite-en-ligne", "publicites-facebook-ne-convertissent-pas", "meta-ads-ou-google-ads"],
+    faq: [
+      {
+        q: "Combien coûte une publicité sur Facebook ?",
+        a: "Vous choisissez votre budget. L'observatoire Talyco relève en 2026 un coût médian de 3,40 € pour 1 000 affichages sur Meta en France.",
+      },
+      {
+        q: "Instagram coûte-t-il plus cher que Facebook ?",
+        a: "Dans les données de l'observatoire Talyco, le CPM médian est de 4,51 € sur Instagram contre 3,96 € sur Facebook. L'écart dépend surtout de l'emplacement et de l'audience.",
+      },
+      {
+        q: "Faut-il payer pour booster une publication ?",
+        a: "Le bouton « Booster » est payant lui aussi, avec moins d'options qu'une campagne créée dans le Gestionnaire de publicités. Pour vendre ou générer des leads, passez par le Gestionnaire.",
+      },
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Une publicité sur Facebook ou Instagram n'a pas de prix catalogue. Vous définissez un budget, Meta diffuse vos annonces aux enchères et vous payez le plus souvent à l'affichage. Voici les repères pour savoir à quoi vous attendre.",
+      },
+      { type: "h2", text: "Combien coûtent 1 000 affichages selon l'emplacement ?" },
+      {
+        type: "table",
+        label: "CPM médian sur Meta en France selon l'emplacement",
+        headers: ["Emplacement", "CPM (1 000 affichages)"],
+        rows: [
+          ["Reels", "environ 2,30 à 2,80 €"],
+          ["Fil d'actualité", "environ 5,40 €"],
+          ["Stories Instagram", "7,30 €"],
+          ["Ensemble de Meta", "3,40 €"],
+        ],
+        note: "Source : observatoire Talyco, juillet 2026 (médianes sur des budgets d'annonceurs français dont Talyco gère les comptes). Votre ciblage et vos créas peuvent donner des coûts différents.",
+      },
+      { type: "h2", text: "Ce qui fait varier le tarif" },
+      {
+        type: "ul",
+        items: [
+          "L'audience : plus elle est étroite et disputée, plus l'affichage coûte cher.",
+          "La saison : la concurrence monte fortement en fin d'année.",
+          "La qualité des créas : une annonce qui retient l'attention obtient de meilleurs coûts.",
+          "L'objectif choisi : optimiser pour des achats coûte plus cher à l'affichage que pour des vues, mais rapporte davantage.",
+        ],
+      },
+      { type: "h2", text: "Quel budget prévoir pour Meta Ads ?" },
+      {
+        type: "p",
+        text: "Meta a besoin de données pour optimiser : comptez environ 50 événements de conversion par semaine et par ensemble de publicités pour sortir de la phase d'apprentissage. Nous recommandons au minimum 1 000 € par mois de budget publicitaire.",
+      },
+      {
+        type: "link",
+        before: "Pour ajouter les frais de gestion à votre calcul, lisez notre guide : ",
+        anchor: "tarif de la publicité en ligne",
+        href: "/blog/cout-agence-publicite-en-ligne",
+      },
+    ],
+  },
+  {
+    slug: "publicite-snapchat-guide",
+    title: "Publicité Snapchat : comment lancer vos SnapAds",
+    description:
+      "Comment faire de la publicité sur Snapchat : compte, Snap Pixel, objectif, ciblage, format des visuels et budget pour lancer vos SnapAds.",
+    date: "2026-12-22",
+    readingMinutes: 5,
+    image: {
+      src: "/blog/publicite-snapchat-guide.png",
+      alt: "Guide pour faire de la publicité sur Snapchat et lancer ses SnapAds",
+      width: 1200,
+      height: 630,
+    },
+    relatedServices: ["snap-ads", "tiktok-ads"],
+    relatedPosts: ["tiktok-ads-premiere-campagne", "budget-publicitaire-debuter-meta-google-ads", "cout-agence-publicite-en-ligne"],
+    faq: [
+      {
+        q: "Comment faire une publicité sur Snapchat ?",
+        a: "Créez un compte professionnel dans Snapchat Ads Manager, installez le Snap Pixel, choisissez un objectif, définissez l'audience et le budget, puis importez une image ou une vidéo verticale.",
+      },
+      {
+        q: "Quel budget minimum pour une pub Snapchat ?",
+        a: "Snapchat indique une dépense minimale de 5 $ par jour et recommande 20 à 50 $ par jour.",
+      },
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Faire de la publicité sur Snapchat se prépare en quelques étapes. Ce guide pratique vous montre comment lancer vos SnapAds proprement, de la création du compte à la première optimisation.",
+      },
+      { type: "h2", text: "1. Créer votre compte Snapchat Ads Manager" },
+      {
+        type: "p",
+        text: "La publicité se gère depuis Snapchat Ads Manager, avec un compte professionnel rattaché à votre entreprise et un moyen de paiement. Un profil public permet de présenter votre marque.",
+      },
+      { type: "h2", text: "2. Installer le Snap Pixel" },
+      {
+        type: "p",
+        text: "Le Snap Pixel mesure ce que font les visiteurs sur votre site : ajout au panier, achat, formulaire envoyé. Complétez-le si possible avec l'API de conversions, et testez les événements avant de dépenser.",
+      },
+      { type: "h2", text: "3. Choisir l'objectif et l'audience" },
+      {
+        type: "p",
+        text: "Choisissez l'objectif qui correspond à votre résultat commercial. Pour l'audience, vous pouvez combiner âge, localisation et centres d'intérêt, utiliser des audiences similaires ou recibler vos visiteurs. Évitez de trop restreindre au départ.",
+      },
+      { type: "h2", text: "4. Préparer des visuels verticaux" },
+      {
+        type: "ul",
+        items: [
+          "Format vertical plein écran 9:16 (1080 × 1920 pixels)",
+          "Une accroche visible dès les premières secondes",
+          "Un message court, lisible sans le son",
+          "Plusieurs variantes pour comparer les accroches",
+        ],
+      },
+      { type: "h2", text: "5. Fixer le budget et optimiser" },
+      {
+        type: "p",
+        text: "Snapchat indique une dépense minimale de 5 $ par jour et recommande 20 à 50 $ par jour. Laissez la campagne apprendre quelques jours, puis comparez le coût par résultat de chaque créa et renouvelez les plus faibles.",
+      },
+      {
+        type: "link",
+        before: "Vous préférez déléguer la mise en place et le suivi ? Découvrez notre accompagnement ",
+        anchor: "Snap Ads",
+        href: "/services/snap-ads",
+      },
+    ],
+  },
+  {
+    slug: "meta-ads-vs-google-ads-ecommerce",
+    title: "Meta Ads vs Google Ads en e-commerce : que choisir ?",
+    description:
+      "E-commerce : Meta Ads ou Google Ads ? Comparez selon votre produit, votre marge et votre catalogue, avec le calcul du ROAS d'équilibre.",
+    date: "2026-12-22",
+    readingMinutes: 5,
+    image: {
+      src: "/blog/meta-ads-vs-google-ads-ecommerce.png",
+      alt: "Meta Ads vs Google Ads pour un site e-commerce : quelle plateforme choisir",
+      width: 1200,
+      height: 630,
+    },
+    relatedServices: ["meta-ads", "google-ads"],
+    relatedPosts: ["meta-ads-ou-google-ads", "roas-calcul-objectif", "performance-max-google-ads"],
+    faq: [
+      {
+        q: "Quelle plateforme choisir pour lancer une boutique en ligne ?",
+        a: "Si votre produit est déjà recherché sur Google, commencez par Shopping. S'il est nouveau ou se vend sur un coup de cœur, commencez par Meta.",
+      },
+      {
+        q: "Quel ROAS faut-il pour être rentable en e-commerce ?",
+        a: "Le ROAS d'équilibre est égal à 1 divisé par votre taux de marge avant publicité. Avec 40 % de marge, il faut au moins un ROAS de 2,5.",
+      },
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Pour une boutique en ligne, la question Meta Ads ou Google Ads se tranche avec trois éléments : ce que vos clients cherchent, à quoi ressemble votre produit et la marge que vous dégagez sur chaque vente.",
+      },
+      { type: "h2", text: "Quelle plateforme selon votre situation ?" },
+      {
+        type: "table",
+        label: "Choisir entre Meta Ads et Google Ads en e-commerce",
+        headers: ["Votre situation", "Levier à tester en premier"],
+        rows: [
+          ["Produit déjà recherché par son nom ou sa catégorie", "Google Shopping"],
+          ["Produit nouveau ou achat coup de cœur", "Meta Ads"],
+          ["Catalogue large avec un flux produits propre", "Performance Max et Shopping"],
+          ["Produit très visuel (mode, beauté, décoration)", "Meta Ads"],
+          ["Relance des visiteurs qui n'ont pas acheté", "Annonces catalogue sur Meta"],
+        ],
+      },
+      { type: "h2", text: "Google Ads pour l'e-commerce" },
+      {
+        type: "p",
+        text: "Les annonces Shopping affichent la photo, le prix et le nom de la boutique au moment de la recherche. Elles s'appuient sur votre flux produits dans Merchant Center : des titres précis et des prix à jour comptent autant que les enchères.",
+      },
+      { type: "h2", text: "Meta Ads pour l'e-commerce" },
+      {
+        type: "p",
+        text: "Sur Facebook et Instagram, la créa fait le travail : vidéos de démonstration, avis clients, mise en situation. Les annonces catalogue montrent ensuite les produits consultés aux visiteurs qui n'ont pas commandé.",
+      },
+      { type: "h2", text: "Vérifier la rentabilité avant d'augmenter le budget" },
+      {
+        type: "p",
+        text: "Calculez votre ROAS d'équilibre : 1 divisé par votre taux de marge avant publicité. Avec 40 % de marge, il est de 2,5. En dessous, chaque vente issue de la publicité vous coûte de l'argent, quelle que soit la plateforme.",
+      },
+      {
+        type: "link",
+        before: "Pour le comparatif complet, hors e-commerce aussi, lisez ",
+        anchor: "Meta Ads vs Google Ads",
+        href: "/blog/meta-ads-ou-google-ads",
       },
     ],
   },

@@ -113,3 +113,9 @@ if __name__ == "__main__":
 def covers_requetes():
     cover("cout-agence-publicite-en-ligne.png", "Tarifs", "Tarif publicité en ligne : combien ça coûte en 2027 ?", "€", 230)
     cover("meta-ads-ou-google-ads.png", "Comparatif", "Meta Ads vs Google Ads : lequel choisir en 2027 ?", "vs", 150)
+
+def covers_satellites():
+    cover("tarif-google-ads.png", "Google Ads", "Tarif Google Ads : combien coûte un clic en 2027 ?", "CPC", 130)
+    cover("tarif-publicite-facebook-instagram.png", "Meta Ads", "Tarif publicité Facebook et Instagram en 2027", "CPM", 130)
+    cover("publicite-snapchat-guide.png", "Snapchat", "Publicité Snapchat : comment lancer vos SnapAds", "9:16", 120)
+    cover("meta-ads-vs-google-ads-ecommerce.png", "E-commerce", "Meta Ads vs Google Ads en e-commerce : que choisir ?", "vs", 150)

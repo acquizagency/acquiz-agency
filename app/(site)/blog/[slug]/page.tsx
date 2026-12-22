@@ -140,6 +140,16 @@ export default function PostPage({ params }: { params: { slug: string } }) {
                 )}
               </figure>
             );
+          if (b.type === "link")
+            return (
+              <p key={i}>
+                {b.before}
+                <Link href={b.href} className="font-semibold text-charcoal underline underline-offset-4">
+                  {b.anchor}
+                </Link>
+                .
+              </p>
+            );
           if (b.type === "table")
             return (
               <figure key={i} className="my-8">
