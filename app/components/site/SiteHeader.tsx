@@ -135,19 +135,18 @@ export default function SiteHeader() {
               id="sous-menu-services"
               className={`${
                 sub
-                  ? "visible block opacity-100 md:translate-y-0 md:scale-100"
-                  : "hidden opacity-0 md:invisible md:block md:-translate-y-2 md:scale-[0.98]"
-              } md:absolute md:-left-20 md:top-full md:w-[32rem] md:origin-top md:transition-[opacity,transform,visibility] md:duration-300`}
+                  ? "visible grid-rows-[1fr] opacity-100 md:translate-y-0 md:scale-100"
+                  : "invisible grid-rows-[0fr] opacity-0 md:-translate-y-2 md:scale-[0.98]"
+              } grid transition-[grid-template-rows,opacity,transform,visibility] duration-500 md:absolute md:-left-20 md:top-full md:block md:w-[32rem] md:origin-top md:duration-300`}
             >
-              <ul className="pl-3 md:grid md:grid-cols-2 md:gap-1 md:rounded-3xl md:border md:border-charcoal/10 md:bg-cream md:p-3 md:shadow-2xl md:shadow-charcoal/10">
+              <ul className="grid min-h-0 grid-cols-2 gap-2 overflow-hidden md:gap-1 md:overflow-visible md:rounded-3xl md:border md:border-charcoal/10 md:bg-cream md:p-3 md:shadow-2xl md:shadow-charcoal/10">
                 {submenu.map((item, i) => (
                   <li
                     key={item.href}
                     // apparition en cascade, sans retarder l'animation de survol
                     style={{ transitionDelay: sub ? `${i * 30}ms` : "0ms" }}
-                    // « Tous les services » ferait doublon avec le lien « Services » sur mobile
-                    className={`${item.href === "/services" ? "hidden md:block " : ""}transition-[opacity,transform] duration-500 ${
-                      sub ? "md:translate-y-0 md:opacity-100" : "md:translate-y-2 md:opacity-0"
+                    className={`transition-[opacity,transform] duration-500 ${
+                      sub ? "translate-y-0 opacity-100" : "translate-y-2 opacity-0"
                     }`}
                   >
                     <Link
@@ -157,9 +156,9 @@ export default function SiteHeader() {
                         setSub(false);
                       }}
                       aria-current={pathname === item.href ? "page" : undefined}
-                      className="group/item flex h-full items-center gap-3 rounded-2xl border border-transparent px-2 py-1.5 transition-[background-color,border-color,box-shadow,transform,color] duration-500 hover:border-charcoal/10 hover:bg-white hover:text-charcoal hover:shadow-lg hover:shadow-charcoal/5 aria-[current=page]:font-semibold aria-[current=page]:text-charcoal md:p-2.5 md:hover:-translate-y-0.5"
+                      className="group/item flex h-full items-center gap-2.5 rounded-2xl border border-charcoal/10 bg-white/60 p-2 text-sm leading-tight transition-[background-color,border-color,box-shadow,transform,color] duration-500 active:scale-95 active:bg-white active:shadow-md md:gap-3 md:border-transparent md:bg-transparent hover:border-charcoal/10 hover:bg-white hover:text-charcoal hover:shadow-lg hover:shadow-charcoal/5 aria-[current=page]:font-semibold aria-[current=page]:text-charcoal md:p-2.5 md:hover:-translate-y-0.5"
                     >
-                      <span className="transition-transform duration-500 group-hover/item:-rotate-6 group-hover/item:scale-110">
+                      <span className="transition-transform duration-500 group-hover/item:-rotate-6 group-hover/item:scale-110 group-active/item:-rotate-6 group-active/item:scale-110">
                         {item.icon}
                       </span>
                       <span className="flex-1">{item.label}</span>
