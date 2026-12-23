@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
 import Checklist from "../../components/audit/Checklist";
@@ -241,33 +240,6 @@ export default function AuditPage() {
       />
 
       <LogoBar />
-
-      {/* Qui fait l'audit */}
-      <section className={`${wrap} py-16`}>
-        <div className="mx-auto flex max-w-3xl flex-col items-center gap-8 sm:flex-row">
-          <Image
-            src="/amin-da-silva-photo.jpg"
-            alt="Amin DA SILVA, à la tête d'Acquiz Agency"
-            width={500}
-            height={625}
-            sizes="200px"
-            className="h-auto w-44 shrink-0 rounded-3xl border border-charcoal/10"
-          />
-          <div>
-            <p className={eyebrow}>Qui fait l&apos;audit</p>
-            <h2 className="mt-3 font-display text-2xl font-semibold text-charcoal">
-              La personne qui pilote les campagnes.
-            </h2>
-            <p className="mt-3 font-body leading-relaxed text-charcoal/75">
-              L&apos;audit est réalisé par Amin DA SILVA : deux ans de paid media en agence avant de lancer
-              Acquiz Agency. Les recommandations viennent de ce qui est appliqué au quotidien sur les comptes.
-            </p>
-            <Link href="/a-propos" className="mt-3 inline-block font-body text-sm font-semibold text-charcoal underline underline-offset-4">
-              Notre histoire
-            </Link>
-          </div>
-        </div>
-      </section>
 
       <div className="mx-auto max-w-3xl px-6 pb-16">
       <section className="mt-14">
