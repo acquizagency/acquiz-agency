@@ -5,7 +5,13 @@ import FadeIn from "./FadeIn";
 
 type Status = "idle" | "loading" | "success" | "error";
 
-export default function ContactForm() {
+export default function ContactForm({
+  title = "Décrivez-nous votre projet",
+  subtitle = "Nous vous répondons sous 24h avec une première analyse offerte.",
+}: {
+  title?: string;
+  subtitle?: string;
+}) {
   const [status, setStatus] = useState<Status>("idle");
 
   async function handleSubmit(e: FormEvent<HTMLFormElement>) {
@@ -34,10 +40,10 @@ export default function ContactForm() {
     <section id="contact" className="mx-auto max-w-2xl px-6 py-24">
       <FadeIn>
         <h2 className="text-center font-display text-3xl font-bold text-charcoal sm:text-4xl">
-          Décrivez-nous votre projet
+          {title}
         </h2>
         <p className="mt-3 text-center font-body text-charcoal/70">
-          Nous vous répondons sous 24h avec une première analyse offerte.
+          {subtitle}
         </p>
       </FadeIn>
 

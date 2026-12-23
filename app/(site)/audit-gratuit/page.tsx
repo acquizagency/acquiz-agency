@@ -1,7 +1,11 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { Metadata } from "next";
+import Checklist from "../../components/audit/Checklist";
+import { scope } from "../../components/audit/scope";
+import ContactForm from "../../components/ContactForm";
+import LogoBar from "../../components/LogoBar";
 import Breadcrumbs from "../../components/site/Breadcrumbs";
-import CtaBand from "../../components/site/CtaBand";
 import JsonLd from "../../components/site/JsonLd";
 import { breadcrumbJsonLd, buildMetadata } from "../../lib/seo";
 import { SITE_NAME, absoluteUrl } from "../../lib/site";
@@ -15,33 +19,48 @@ export const metadata: Metadata = buildMetadata({
   path: PATH,
 });
 
-const analysed = [
+const figures = [
+  { value: "+30", label: "clients accompagnés" },
+  { value: "+1 M€", label: "dépensés en publicité" },
+  { value: "24h", label: "pour un premier retour" },
+  { value: "0 €", label: "sans engagement" },
+];
+
+const moments = [
   {
-    title: "Le tracking",
-    text: "Pixel Meta, API de conversions, balise Google, événements et déduplication : vos conversions remontent-elles correctement aux plateformes ?",
+    title: "Vous avez testé seul",
+    text: "Vous avez lancé des publicités vous-même, sans obtenir les résultats attendus.",
   },
   {
-    title: "La structure des campagnes",
-    text: "Objectifs, audiences, répartition des budgets, découpage des campagnes et des groupes d'annonces.",
+    title: "Votre prestataire ne vous convainc plus",
+    text: "Vous voulez un avis extérieur avant de continuer ou de changer.",
   },
   {
-    title: "Les créas et les messages",
-    text: "Qualité et variété des visuels et des vidéos, angles testés, signes de fatigue créative.",
+    title: "Votre coût d'acquisition grimpe",
+    text: "Les résultats se dégradent et personne ne sait vous dire pourquoi.",
   },
   {
-    title: "La landing page",
-    text: "Cohérence avec l'annonce, clarté du message, longueur du formulaire, vitesse et affichage mobile.",
-  },
-  {
-    title: "Vos indicateurs",
-    text: "Coût par lead ou par acquisition, ROAS, et surtout leur comparaison avec votre marge réelle.",
+    title: "Vous voulez augmenter le budget",
+    text: "Mieux vaut vérifier que la structure et la mesure tiennent avant d'investir plus.",
   },
 ];
 
-const steps = [
-  "Vous remplissez le formulaire : prénom, e-mail, téléphone et adresse de votre site. Le budget publicitaire est facultatif.",
-  "Nous analysons votre site, votre offre et, si vous en avez, vos campagnes en cours.",
-  "Nous vous recontactons sous 24h pour vous présenter nos constats et les priorités à traiter.",
+const stages = [
+  {
+    title: "Premier regard",
+    text: "Vous remplissez le formulaire. Nous regardons votre site, votre offre et vos annonces visibles, puis nous vous recontactons sous 24h.",
+    result: "Les premiers points à traiter et les accès à prévoir",
+  },
+  {
+    title: "Analyse",
+    text: "Avec un accès à vos comptes, nous passons en revue les huit points du périmètre.",
+    result: "Un diagnostic de ce qui coûte et de ce qui rapporte",
+  },
+  {
+    title: "Restitution",
+    text: "Nous vous présentons nos constats de vive voix et répondons à vos questions.",
+    result: "Des actions classées par priorité",
+  },
 ];
 
 const selfCheck = [
@@ -69,7 +88,19 @@ const faq = [
     q: "Quelles plateformes sont couvertes ?",
     a: "Meta Ads (Facebook et Instagram), Google Ads, TikTok Ads, LinkedIn Ads, Snap Ads et ChatGPT Ads, ainsi que votre landing page.",
   },
+  {
+    q: "Quels accès faut-il donner ?",
+    a: "Aucun pour envoyer votre demande. Pour l'analyse complète, un accès à vos comptes publicitaires et à vos outils de mesure est nécessaire.",
+  },
+  {
+    q: "Que se passe-t-il après l'audit ?",
+    a: "Vous êtes libre : appliquer les recommandations vous-même ou nous confier vos campagnes. L'audit ne vous engage à rien.",
+  },
 ];
+
+const eyebrow = "font-body text-sm font-semibold uppercase tracking-wider text-charcoal/50";
+const title = "mt-3 font-display text-3xl font-bold text-charcoal sm:text-4xl";
+const wrap = "mx-auto max-w-6xl px-6";
 
 export default function AuditPage() {
   const crumbs = [
@@ -100,57 +131,145 @@ export default function AuditPage() {
   };
 
   return (
-    <article className="mx-auto max-w-4xl px-6 py-10 sm:py-14">
+    <article>
       <JsonLd data={serviceLd} />
       <JsonLd data={faqLd} />
       <JsonLd data={breadcrumbJsonLd(crumbs)} />
 
-      <Breadcrumbs items={[{ name: "Accueil", path: "/" }, { name: "Audit gratuit" }]} />
+      {/* Accroche */}
+      <div className={`${wrap} py-10 sm:py-14`}>
+        <Breadcrumbs items={[{ name: "Accueil", path: "/" }, { name: "Audit gratuit" }]} />
+        <div className="mt-10 grid items-center gap-12 lg:grid-cols-[1.25fr_1fr]">
+          <div>
+            <p className={eyebrow}>Audit · Meta Ads, Google Ads et plus</p>
+            <h1 className="mt-3 font-display text-4xl font-bold leading-tight text-charcoal sm:text-5xl">
+              Audit gratuit de votre compte publicitaire
+            </h1>
+            <p className="mt-6 max-w-xl font-body text-lg leading-relaxed text-charcoal/75">
+              Nous passons en revue votre suivi, vos campagnes, vos créas et votre landing page, puis nous vous
+              disons clairement ce qui freine vos résultats et par où commencer.
+            </p>
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+              <a
+                href="#contact"
+                className="rounded-full bg-charcoal px-7 py-3.5 text-center font-body font-semibold text-cream transition-transform hover:scale-[1.03]"
+              >
+                Demander mon audit →
+              </a>
+              <a
+                href="#perimetre"
+                className="rounded-full border border-charcoal/20 px-7 py-3.5 text-center font-body font-semibold text-charcoal transition-colors hover:border-charcoal/50"
+              >
+                Voir ce qui est vérifié
+              </a>
+            </div>
+          </div>
+          <Checklist />
+        </div>
 
-      <h1 className="mt-6 font-display text-3xl font-bold leading-tight text-charcoal sm:text-4xl">
-        Audit gratuit de votre compte publicitaire (Meta Ads, Google Ads)
-      </h1>
-      <p className="mt-6 font-body text-lg leading-relaxed text-charcoal/75">
-        Vous dépensez déjà en publicité sans être certain que cela rapporte, ou vous hésitez à vous
-        lancer ? Nous passons en revue votre tracking, vos campagnes, vos créas et votre landing page, puis
-        nous vous disons clairement ce qui freine vos résultats et par où commencer. L&apos;audit est
-        offert et sans engagement.
-      </p>
-      <div className="mt-8">
-        <Link
-          href="/contact"
-          className="inline-flex items-center gap-2 rounded-full bg-charcoal px-7 py-3.5 font-body font-semibold text-cream transition-transform hover:scale-[1.03]"
-        >
-          Demander mon audit gratuit →
-        </Link>
-      </div>
-
-      <section className="mt-14">
-        <h2 className="font-display text-2xl font-semibold text-charcoal">Ce que nous analysons</h2>
-        <ul className="mt-6 grid gap-4 sm:grid-cols-2">
-          {analysed.map((a) => (
-            <li key={a.title} className="rounded-2xl border border-charcoal/10 bg-white/60 p-5">
-              <h3 className="font-display text-lg font-semibold text-charcoal">{a.title}</h3>
-              <p className="mt-2 font-body text-sm leading-relaxed text-charcoal/70">{a.text}</p>
+        <ul className="mt-14 grid grid-cols-2 gap-4 lg:grid-cols-4">
+          {figures.map((f) => (
+            <li key={f.label} className="rounded-3xl border border-charcoal/10 bg-white/60 p-6 text-center">
+              <p className="font-display text-3xl font-bold text-charcoal">{f.value}</p>
+              <p className="mt-1 font-body text-sm text-charcoal/65">{f.label}</p>
             </li>
           ))}
         </ul>
-      </section>
+      </div>
 
-      <section className="mt-14">
-        <h2 className="font-display text-2xl font-semibold text-charcoal">Comment ça se passe</h2>
-        <ol className="mt-6 space-y-4">
-          {steps.map((s, i) => (
-            <li key={s} className="flex gap-4 font-body text-charcoal/75">
-              <span className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-charcoal font-display text-sm font-semibold text-cream">
-                {i + 1}
-              </span>
-              <span className="pt-1">{s}</span>
+      {/* Périmètre */}
+      <section id="perimetre" className={`${wrap} scroll-mt-20 py-14`}>
+        <p className={eyebrow}>Le périmètre</p>
+        <h2 className={title}>Ce que nous vérifions dans vos campagnes.</h2>
+        <ol className="mt-10 grid gap-x-12 md:grid-cols-2">
+          {scope.map((item, i) => (
+            <li key={item.title} className="flex gap-5 border-t border-charcoal/10 py-7">
+              <span className="font-display text-sm font-bold text-charcoal/35">0{i + 1}</span>
+              <div>
+                <h3 className="font-display text-xl font-semibold text-charcoal">{item.title}</h3>
+                <p className="mt-1 font-body text-charcoal/70">{item.text}</p>
+                <ul className="mt-3 space-y-1.5 font-body text-sm text-charcoal/80">
+                  {item.points.map((point) => (
+                    <li key={point} className="flex gap-2.5">
+                      <span aria-hidden="true" className="font-semibold text-charcoal">✓</span>
+                      {point}
+                    </li>
+                  ))}
+                </ul>
+              </div>
             </li>
           ))}
         </ol>
       </section>
 
+      {/* Quand */}
+      <section className={`${wrap} py-14`}>
+        <p className={eyebrow}>Le bon moment</p>
+        <h2 className={title}>Quand demander un audit ?</h2>
+        <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {moments.map((m) => (
+            <li key={m.title} className="rounded-3xl border border-charcoal/10 bg-white/60 p-6">
+              <h3 className="font-display text-lg font-semibold text-charcoal">{m.title}</h3>
+              <p className="mt-2 font-body text-sm leading-relaxed text-charcoal/70">{m.text}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      {/* Méthode */}
+      <section className={`${wrap} py-14`}>
+        <div className="rounded-3xl bg-charcoal px-6 py-12 text-cream sm:px-12">
+          <p className="font-body text-sm font-semibold uppercase tracking-wider text-cream/50">La méthode</p>
+          <h2 className="mt-3 font-display text-3xl font-bold sm:text-4xl">Du premier regard au plan d&apos;action.</h2>
+          <ol className="mt-10 grid gap-8 md:grid-cols-3">
+            {stages.map((st, i) => (
+              <li key={st.title} className="flex flex-col border-t border-cream/20 pt-5">
+                <p className="font-display text-sm font-bold text-cream/40">0{i + 1}</p>
+                <h3 className="mt-2 font-display text-xl font-semibold">{st.title}</h3>
+                <p className="mt-2 font-body text-sm leading-relaxed text-cream/70">{st.text}</p>
+                <p className="mt-auto pt-5 font-body text-sm font-semibold">→ {st.result}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* Demande */}
+      <ContactForm
+        title="Demandez votre audit gratuit"
+        subtitle="Quelques informations suffisent. Nous vous répondons sous 24h."
+      />
+
+      <LogoBar />
+
+      {/* Qui fait l'audit */}
+      <section className={`${wrap} py-16`}>
+        <div className="mx-auto flex max-w-3xl flex-col items-center gap-8 sm:flex-row">
+          <Image
+            src="/amin-da-silva-photo.jpg"
+            alt="Amin DA SILVA, à la tête d'Acquiz Agency"
+            width={500}
+            height={625}
+            sizes="200px"
+            className="h-auto w-44 shrink-0 rounded-3xl border border-charcoal/10"
+          />
+          <div>
+            <p className={eyebrow}>Qui fait l&apos;audit</p>
+            <h2 className="mt-3 font-display text-2xl font-semibold text-charcoal">
+              La personne qui pilote les campagnes.
+            </h2>
+            <p className="mt-3 font-body leading-relaxed text-charcoal/75">
+              L&apos;audit est réalisé par Amin DA SILVA : deux ans de paid media en agence avant de lancer
+              Acquiz Agency. Les recommandations viennent de ce qui est appliqué au quotidien sur les comptes.
+            </p>
+            <Link href="/a-propos" className="mt-3 inline-block font-body text-sm font-semibold text-charcoal underline underline-offset-4">
+              Notre histoire
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <div className="mx-auto max-w-3xl px-6 pb-16">
       <section className="mt-14">
         <h2 className="font-display text-2xl font-semibold text-charcoal">
           Faire un premier diagnostic vous-même
@@ -201,8 +320,6 @@ export default function AuditPage() {
         </div>
       </section>
 
-      <div className="mt-14">
-        <CtaBand />
       </div>
     </article>
   );
