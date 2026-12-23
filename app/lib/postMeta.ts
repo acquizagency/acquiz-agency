@@ -56,7 +56,7 @@ const meta: Record<string, { category: Category; summary: string }> = {
   "budget-publicitaire-debuter-meta-google-ads": {
     category: "Stratégie",
     summary:
-      "Un budget de test se calcule : coût d'acquisition cible multiplié par le nombre de résultats nécessaires pour conclure. Notre repère habituel est d'au moins 1 000 € par mois et par plateforme.",
+      "Un budget de test se calcule : coût d'acquisition cible multiplié par le nombre de résultats nécessaires pour conclure. Notre repère habituel est d'au moins 600 € par mois et par plateforme.",
   },
   "landing-page-ou-site-web-publicite": {
     category: "Landing page",
@@ -91,7 +91,7 @@ const meta: Record<string, { category: Category; summary: string }> = {
   "tarif-publicite-facebook-instagram": {
     category: "Meta Ads",
     summary:
-      "Une publicité Facebook ou Instagram n'a pas de prix catalogue : Meta diffuse aux enchères et vous payez le plus souvent à l'affichage. Nous recommandons au minimum 1 000 € par mois de budget publicitaire.",
+      "Une publicité Facebook ou Instagram n'a pas de prix catalogue : Meta diffuse aux enchères et vous payez le plus souvent à l'affichage. Nous recommandons au minimum 600 € par mois de budget publicitaire.",
   },
   "publicite-snapchat-guide": {
     category: "Snap Ads",

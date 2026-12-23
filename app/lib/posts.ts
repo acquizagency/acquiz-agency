@@ -279,7 +279,7 @@ export const posts: Post[] = [
       },
       {
         q: "Quel budget prévoir pour chaque plateforme ?",
-        a: "Nous recommandons au minimum 1 000 € par mois et par plateforme pour que les algorithmes disposent d'assez de données.",
+        a: "Nous recommandons au minimum 600 € par mois et par plateforme pour que les algorithmes disposent d'assez de données.",
       },
     ],
     content: [
@@ -339,7 +339,7 @@ export const posts: Post[] = [
       { type: "h2", text: "Faut-il faire les deux ?" },
       {
         type: "p",
-        text: "À terme, oui, car les deux plateformes sont complémentaires : Meta fait découvrir et alimente vos audiences de retargeting, Google capte ceux qui cherchent vraiment. Mais avec un budget limité, mieux vaut concentrer vos moyens sur une seule plateforme plutôt que de les disperser. Nous recommandons au minimum 1 000 € par mois et par plateforme pour que les algorithmes disposent d'assez de données.",
+        text: "À terme, oui, car les deux plateformes sont complémentaires : Meta fait découvrir et alimente vos audiences de retargeting, Google capte ceux qui cherchent vraiment. Mais avec un budget limité, mieux vaut concentrer vos moyens sur une seule plateforme plutôt que de les disperser. Nous recommandons au minimum 600 € par mois et par plateforme pour que les algorithmes disposent d'assez de données.",
       },
       { type: "h2", text: "Ce qui compte avant de lancer" },
       {
@@ -446,7 +446,7 @@ export const posts: Post[] = [
       },
       {
         q: "Quel budget minimum pour faire de la publicité en ligne ?",
-        a: "Techniquement, quelques euros par jour suffisent pour diffuser. Pour obtenir assez de données et juger la rentabilité, nous recommandons au minimum 1 000 € par mois et par plateforme.",
+        a: "Techniquement, quelques euros par jour suffisent pour diffuser. Pour obtenir assez de données et juger la rentabilité, nous recommandons au minimum 600 € par mois et par plateforme.",
       },
       {
         q: "Qu'est-ce qui fait varier le coût de la publicité en ligne ?",
@@ -550,7 +550,7 @@ export const posts: Post[] = [
       { type: "h2", text: "Quel budget média prévoir ?" },
       {
         type: "p",
-        text: "Les algorithmes ont besoin de données pour apprendre. Nous recommandons un minimum d'environ 1 000 € par mois et par plateforme pour obtenir des résultats exploitables. En dessous, les tests prennent trop de temps et les conclusions restent fragiles. Les honoraires doivent rester raisonnables au regard de ce budget : il n'a pas de sens de payer des honoraires supérieurs à l'argent que vous investissez en publicité.",
+        text: "Les algorithmes ont besoin de données pour apprendre. Nous recommandons un minimum d'environ 600 € par mois et par plateforme pour obtenir des résultats exploitables. En dessous, les tests prennent trop de temps et les conclusions restent fragiles. Les honoraires doivent rester raisonnables au regard de ce budget : il n'a pas de sens de payer des honoraires supérieurs à l'argent que vous investissez en publicité.",
       },
       { type: "h2", text: "Comparer deux devis" },
       {
@@ -854,7 +854,7 @@ export const posts: Post[] = [
       { type: "h2", text: "Concentrer plutôt que disperser" },
       {
         type: "p",
-        text: "Avec un budget limité, lancez une seule plateforme, une ou deux campagnes et une offre claire. Notre repère habituel est d'au moins 1 000 € par mois et par plateforme pour disposer de données exploitables. Mieux vaut réussir sur un levier, puis étendre, que d'en lancer trois avec un budget insuffisant sur chacun.",
+        text: "Avec un budget limité, lancez une seule plateforme, une ou deux campagnes et une offre claire. Notre repère habituel est d'au moins 600 € par mois et par plateforme pour disposer de données exploitables. Mieux vaut réussir sur un levier, puis étendre, que d'en lancer trois avec un budget insuffisant sur chacun.",
       },
       { type: "h2", text: "Budget quotidien ou budget total ?" },
       {
@@ -1097,7 +1097,7 @@ export const posts: Post[] = [
       { type: "h2", text: "Performance Max pour une PME : quel budget ?" },
       {
         type: "p",
-        text: "Google propose des budgets quotidiens conseillés lors de la création. De notre côté, nous recommandons au minimum 1 000 € par mois pour obtenir assez de données. À titre de repère, l'observatoire Talyco relevait en juillet 2026 un coût médian de 0,22 € par clic et de 8,30 € par lead sur Performance Max, chiffres à vérifier sur votre propre activité.",
+        text: "Google propose des budgets quotidiens conseillés lors de la création. De notre côté, nous recommandons au minimum 600 € par mois pour obtenir assez de données. À titre de repère, l'observatoire Talyco relevait en juillet 2026 un coût médian de 0,22 € par clic et de 8,30 € par lead sur Performance Max, chiffres à vérifier sur votre propre activité.",
       },
       {
         type: "p",
@@ -1364,7 +1364,7 @@ export const posts: Post[] = [
       },
       {
         q: "Y a-t-il un budget minimum sur Google Ads ?",
-        a: "Google n'impose pas de budget minimum élevé : vous fixez un budget quotidien. Pour obtenir des résultats exploitables, nous recommandons au minimum 1 000 € par mois.",
+        a: "Google n'impose pas de budget minimum élevé : vous fixez un budget quotidien. Pour obtenir des résultats exploitables, nous recommandons au minimum 600 € par mois.",
       },
       {
         q: "Peut-on dépasser son budget quotidien ?",
@@ -1480,7 +1480,7 @@ export const posts: Post[] = [
       { type: "h2", text: "Quel budget prévoir pour Meta Ads ?" },
       {
         type: "p",
-        text: "Meta a besoin de données pour optimiser : comptez environ 50 événements de conversion par semaine et par ensemble de publicités pour sortir de la phase d'apprentissage. Nous recommandons au minimum 1 000 € par mois de budget publicitaire.",
+        text: "Meta a besoin de données pour optimiser : comptez environ 50 événements de conversion par semaine et par ensemble de publicités pour sortir de la phase d'apprentissage. Nous recommandons au minimum 600 € par mois de budget publicitaire.",
       },
       {
         type: "link",

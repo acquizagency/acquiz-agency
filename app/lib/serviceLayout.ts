@@ -10,7 +10,7 @@ export type ServiceLayout = {
   method: { title: string; steps: Card[]; replaces?: string };
 };
 
-const budget = { value: "1 000 €", label: "de budget publicitaire mensuel conseillé au minimum" };
+const budget = { value: "600 €", label: "de budget publicitaire mensuel conseillé au minimum" };
 const audit = { value: "24h", label: "pour un premier retour sur votre audit gratuit" };
 
 export const serviceLayouts: Record<string, ServiceLayout> = {

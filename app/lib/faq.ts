@@ -3,7 +3,7 @@ export type HomeFaq = { q: string; a: string };
 export const faqs: HomeFaq[] = [
   {
     q: "Quel budget minimum pour commencer ?",
-    a: "Nous recommandons au minimum 1 000€/mois de budget publicitaire par plateforme pour que les algorithmes aient assez de données.",
+    a: "Nous recommandons au minimum 600€/mois de budget publicitaire par plateforme pour que les algorithmes aient assez de données.",
   },
   {
     q: "Est-ce que vous gérez aussi le tracking ?",

@@ -67,7 +67,7 @@ export const services: ServicePageData[] = [
     faq: [
       {
         q: "Quel budget prévoir pour Meta Ads ?",
-        a: "Nous recommandons au minimum 1 000 €/mois de budget publicitaire par plateforme, afin que l'algorithme dispose d'assez de données pour optimiser vos campagnes.",
+        a: "Nous recommandons au minimum 600 €/mois de budget publicitaire par plateforme, afin que l'algorithme dispose d'assez de données pour optimiser vos campagnes.",
       },
       {
         q: "Faut-il un Pixel et l'API de conversions ?",
@@ -295,7 +295,7 @@ export const services: ServicePageData[] = [
         title: "Combien coûte Snap Ads ?",
         paragraphs: [
           "Snapchat fonctionne aux enchères : il n'y a pas de tarif fixe. Selon la page tarifs officielle de Snapchat, la dépense minimale est de 5 $ par jour, et la plateforme recommande plutôt 20 à 50 $ par jour.",
-          "Pour juger la rentabilité d'une campagne, nous recommandons au minimum 1 000 € par mois de budget publicitaire, auxquels s'ajoutent les frais de gestion si vous nous la confiez.",
+          "Pour juger la rentabilité d'une campagne, nous recommandons au minimum 600 € par mois de budget publicitaire, auxquels s'ajoutent les frais de gestion si vous nous la confiez.",
         ],
       },
       {
@@ -350,7 +350,7 @@ export const services: ServicePageData[] = [
       },
       {
         q: "Faut-il un budget minimum ?",
-        a: "Nous recommandons au minimum 1 000 €/mois de budget publicitaire par plateforme, afin que l'algorithme dispose d'assez de données pour optimiser.",
+        a: "Nous recommandons au minimum 600 €/mois de budget publicitaire par plateforme, afin que l'algorithme dispose d'assez de données pour optimiser.",
       },
     ],
     relatedServices: ["tiktok-ads", "meta-ads"],
