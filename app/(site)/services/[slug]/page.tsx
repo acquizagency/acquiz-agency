@@ -24,7 +24,7 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
     title: s.metaTitle,
     description: s.metaDescription,
     path: `/services/${s.slug}`,
-    image: { url: `/services/${s.slug}.png`, width: 1200, height: 630, alt: s.imageAlt },
+    image: { url: `/services/${s.slug}.jpg`, width: 1200, height: 630, alt: s.imageAlt },
   });
 }
 
@@ -48,7 +48,7 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
     serviceType: s.name,
     description: s.metaDescription,
     url: absoluteUrl(path),
-    image: absoluteUrl(`/services/${s.slug}.png`),
+    image: absoluteUrl(`/services/${s.slug}.jpg`),
     provider: { "@type": "ProfessionalService", name: SITE_NAME, url: absoluteUrl("/") },
     areaServed: { "@type": "Country", name: "France" },
   };
@@ -90,7 +90,7 @@ export default function ServicePage({ params }: { params: { slug: string } }) {
       </div>
 
       <Image
-        src={`/services/${s.slug}.png`}
+        src={`/services/${s.slug}.jpg`}
         alt={s.imageAlt}
         width={1200}
         height={630}
