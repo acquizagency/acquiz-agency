@@ -44,7 +44,7 @@ export default function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-charcoal/10 bg-cream/95 backdrop-blur">
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-3">
+      <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-2.5">
         <Link href="/" aria-label="Acquiz Agency — accueil">
           <Image
             src="/logo/wordmark-dark.png"
@@ -52,7 +52,7 @@ export default function SiteHeader() {
             width={220}
             height={106}
             priority
-            className="h-9 w-auto"
+            className="h-11 w-auto"
           />
         </Link>
 
