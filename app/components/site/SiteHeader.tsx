@@ -13,6 +13,24 @@ const links = [
   { href: "/a-propos", label: "À propos" },
 ];
 
+// Les 7 prestations et un lien vers la page d'ensemble : 4 lignes sur 2 colonnes
+const submenu = [
+  ...services.map((service) => ({
+    href: `/services/${service.slug}`,
+    label: service.name,
+    icon: <ServiceBadge service={service} size="sm" />,
+  })),
+  {
+    href: "/services",
+    label: "Tous les services",
+    icon: (
+      <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg border border-charcoal/15 text-lg">
+        +
+      </span>
+    ),
+  },
+];
+
 export default function SiteHeader() {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
@@ -117,24 +135,40 @@ export default function SiteHeader() {
               id="sous-menu-services"
               className={`${
                 sub
-                  ? "visible block opacity-100 md:translate-y-0"
-                  : "hidden opacity-0 md:invisible md:block md:-translate-y-2"
-              } md:absolute md:-left-4 md:top-full md:w-72 md:transition-[opacity,transform,visibility] md:duration-300`}
+                  ? "visible block opacity-100 md:translate-y-0 md:scale-100"
+                  : "hidden opacity-0 md:invisible md:block md:-translate-y-2 md:scale-[0.98]"
+              } md:absolute md:-left-20 md:top-full md:w-[32rem] md:origin-top md:transition-[opacity,transform,visibility] md:duration-300`}
             >
-              <ul className="pl-3 md:rounded-2xl md:border md:border-charcoal/10 md:bg-cream md:p-2 md:shadow-xl md:shadow-charcoal/10">
-                {services.map((service) => (
-                  <li key={service.slug}>
+              <ul className="pl-3 md:grid md:grid-cols-2 md:gap-1 md:rounded-3xl md:border md:border-charcoal/10 md:bg-cream md:p-3 md:shadow-2xl md:shadow-charcoal/10">
+                {submenu.map((item, i) => (
+                  <li
+                    key={item.href}
+                    // apparition en cascade, sans retarder l'animation de survol
+                    style={{ transitionDelay: sub ? `${i * 30}ms` : "0ms" }}
+                    // « Tous les services » ferait doublon avec le lien « Services » sur mobile
+                    className={`${item.href === "/services" ? "hidden md:block " : ""}transition-[opacity,transform] duration-500 ${
+                      sub ? "md:translate-y-0 md:opacity-100" : "md:translate-y-2 md:opacity-0"
+                    }`}
+                  >
                     <Link
-                      href={`/services/${service.slug}`}
+                      href={item.href}
                       onClick={() => {
                         setOpen(false);
                         setSub(false);
                       }}
-                      aria-current={pathname === `/services/${service.slug}` ? "page" : undefined}
-                      className="flex items-center gap-3 rounded-xl px-2 py-1.5 transition-colors hover:bg-charcoal/5 hover:text-charcoal aria-[current=page]:font-semibold aria-[current=page]:text-charcoal"
+                      aria-current={pathname === item.href ? "page" : undefined}
+                      className="group/item flex h-full items-center gap-3 rounded-2xl border border-transparent px-2 py-1.5 transition-[background-color,border-color,box-shadow,transform,color] duration-500 hover:border-charcoal/10 hover:bg-white hover:text-charcoal hover:shadow-lg hover:shadow-charcoal/5 aria-[current=page]:font-semibold aria-[current=page]:text-charcoal md:p-2.5 md:hover:-translate-y-0.5"
                     >
-                      <ServiceBadge service={service} size="sm" />
-                      {service.name}
+                      <span className="transition-transform duration-500 group-hover/item:-rotate-6 group-hover/item:scale-110">
+                        {item.icon}
+                      </span>
+                      <span className="flex-1">{item.label}</span>
+                      <span
+                        aria-hidden="true"
+                        className="hidden -translate-x-2 opacity-0 transition-[opacity,transform] duration-500 group-hover/item:translate-x-0 group-hover/item:opacity-100 md:block"
+                      >
+                        →
+                      </span>
                     </Link>
                   </li>
                 ))}
