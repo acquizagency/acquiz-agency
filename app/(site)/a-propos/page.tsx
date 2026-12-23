@@ -72,7 +72,7 @@ export default function AboutPage() {
         </div>
         <figure>
           <Image
-            src="/amin-da-silva.jpg"
+            src="/amin-da-silva-portrait.jpg"
             alt="Amin DA SILVA, à la tête d'Acquiz Agency"
             width={800}
             height={1000}
