@@ -62,6 +62,9 @@ export default function ContactForm({
             </div>
           ) : (
             <form onSubmit={handleSubmit} className="flex flex-col gap-5">
+              {/* Champ piège : invisible pour les visiteurs, rempli par les robots. */}
+              <input type="text" name="hp_check" tabIndex={-1} autoComplete="off" aria-hidden="true" className="hidden" />
+
               <div>
                 <label className="mb-1.5 block font-body text-sm font-medium text-charcoal">
                   Prénom *
