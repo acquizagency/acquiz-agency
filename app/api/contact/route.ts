@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { isEmail, leadEmail } from "../../lib/leadEmail";
 
 export async function POST(req: NextRequest) {
   const { prenom, email, telephone, site, budget, message } = await req.json();
@@ -9,12 +10,15 @@ export async function POST(req: NextRequest) {
 
   const apiKey = process.env.RESEND_API_KEY;
 
-  const body = `Prénom: ${prenom}
-Email: ${email}
-Téléphone: ${telephone}
-Site / activité: ${site}
-Budget mensuel: ${budget || "—"}
-Message: ${message || "—"}`;
+  const lead = {
+    prenom: String(prenom),
+    email: String(email).trim(),
+    telephone: String(telephone),
+    site: String(site),
+    budget: budget ? String(budget) : undefined,
+    message: message ? String(message) : undefined,
+  };
+  const { html, text } = leadEmail(lead);
 
   if (apiKey) {
     const res = await fetch("https://api.resend.com/emails", {
@@ -26,8 +30,12 @@ Message: ${message || "—"}`;
       body: JSON.stringify({
         from: "Acquiz Agency <noreply@acquiz.fr>",
         to: ["contact@acquiz.fr"],
-        subject: `Nouvelle demande d'audit — ${prenom}`,
-        text: body,
+        // « Répondre » écrit directement au prospect (seulement si l'adresse est valide,
+        // sinon Resend refuserait l'envoi et la demande serait perdue).
+        ...(isEmail(lead.email) && { reply_to: lead.email }),
+        subject: `Nouvelle demande d'audit — ${lead.prenom}`,
+        html,
+        text,
       }),
     });
 
