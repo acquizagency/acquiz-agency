@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
+import GridBackground from "./GridBackground";
 
 const trustPoints = [
   { emoji: "🎁", text: "Audit offert sans engagement" },
@@ -12,14 +13,7 @@ const trustPoints = [
 export default function Hero() {
   return (
     <section className="relative min-h-screen flex flex-col overflow-hidden">
-      <div
-        className="pointer-events-none absolute inset-0 opacity-[0.05]"
-        style={{
-          backgroundImage:
-            "linear-gradient(#332D2D 1px, transparent 1px), linear-gradient(90deg, #332D2D 1px, transparent 1px)",
-          backgroundSize: "56px 56px",
-        }}
-      />
+      <GridBackground />
 
       <div className="relative mx-auto w-full max-w-6xl px-6 pt-10">
         <Image

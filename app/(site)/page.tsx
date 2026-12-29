@@ -3,6 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import CtaBand from "../components/site/CtaBand";
 import JsonLd from "../components/site/JsonLd";
+import GridBackground from "../components/GridBackground";
 import Faq from "../components/Faq";
 import LogoBar from "../components/LogoBar";
 import Services from "../components/Services";
@@ -37,27 +38,37 @@ export default function Home() {
         }}
       />
 
-      <section className="mx-auto max-w-4xl px-6 py-20 text-center sm:py-28">
-        <h1 className="font-display text-4xl font-bold leading-tight text-charcoal sm:text-6xl">
-          Acquiz Agency, agence d&apos;acquisition en publicité en ligne
-        </h1>
-        <p className="mx-auto mt-6 max-w-2xl font-body text-lg leading-relaxed text-charcoal/70">
-          Nous pilotons vos campagnes Meta Ads, Google Ads, TikTok Ads, LinkedIn Ads, Snap Ads et ChatGPT Ads, et
-          nous concevons les landing pages qui transforment vos visiteurs en clients.
-        </p>
-        <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
-          <Link
-            href="/contact"
-            className="rounded-full bg-charcoal px-8 py-4 font-body font-semibold text-cream transition-transform hover:scale-[1.03]"
-          >
-            Demander un audit gratuit →
-          </Link>
-          <Link
-            href="/services"
-            className="rounded-full border border-charcoal/20 px-8 py-4 font-body font-semibold text-charcoal transition-colors hover:border-charcoal/50"
-          >
-            Voir nos services
-          </Link>
+      <section className="relative overflow-hidden">
+        <GridBackground />
+        <div className="relative mx-auto max-w-4xl px-6 py-20 text-center sm:py-28">
+          <h1 className="font-display text-4xl font-bold leading-tight text-charcoal sm:text-6xl md:text-7xl">
+            Transformez votre budget pub en{" "}
+            <span
+              className="rounded-md bg-charcoal px-2 text-cream"
+              style={{ boxDecorationBreak: "clone", WebkitBoxDecorationBreak: "clone" }}
+            >
+              clients, pas en clics
+            </span>
+            .
+          </h1>
+          <p className="mx-auto mt-6 max-w-2xl font-body text-lg leading-relaxed text-charcoal/70">
+            Nous pilotons vos campagnes Meta Ads, Google Ads, TikTok Ads, LinkedIn Ads, Snap Ads et ChatGPT Ads, et
+            nous concevons les landing pages qui transforment vos visiteurs en clients.
+          </p>
+          <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
+            <Link
+              href="/contact"
+              className="rounded-full bg-charcoal px-8 py-4 font-body font-semibold text-cream transition-transform hover:scale-[1.03]"
+            >
+              Demander un audit gratuit →
+            </Link>
+            <Link
+              href="/services"
+              className="rounded-full border border-charcoal/20 px-8 py-4 font-body font-semibold text-charcoal transition-colors hover:border-charcoal/50"
+            >
+              Voir nos services
+            </Link>
+          </div>
         </div>
       </section>
 
