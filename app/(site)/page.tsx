@@ -41,6 +41,9 @@ export default function Home() {
       <section className="relative overflow-hidden">
         <GridBackground />
         <div className="relative mx-auto max-w-4xl px-6 py-20 text-center sm:py-28">
+          <span className="mb-6 inline-block rounded-full border border-charcoal/20 px-5 py-2 font-body text-sm text-charcoal/70 sm:text-base">
+            Agence experte en publicité en ligne Lead Gen &amp; e-commerce
+          </span>
           <h1 className="font-display text-4xl font-bold leading-tight text-charcoal sm:text-6xl md:text-7xl">
             Transformez votre budget pub en{" "}
             <span
