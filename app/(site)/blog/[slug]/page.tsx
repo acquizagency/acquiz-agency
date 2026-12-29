@@ -31,8 +31,9 @@ export function generateStaticParams() {
 
 export const dynamicParams = false;
 
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
-  const p = getPost(params.slug);
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params;
+  const p = getPost(slug);
   if (!p) return {};
   return buildMetadata({
     // Google tronque les titres au-delà de ~60 caractères : on retire la marque si besoin.
@@ -45,8 +46,9 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   });
 }
 
-export default function PostPage({ params }: { params: { slug: string } }) {
-  const p = getPost(params.slug);
+export default async function PostPage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const p = getPost(slug);
   if (!p) notFound();
 
   const path = `/blog/${p.slug}`;

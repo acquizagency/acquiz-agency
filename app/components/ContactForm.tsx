@@ -72,6 +72,7 @@ export default function ContactForm({
                 <input
                   required
                   name="prenom"
+                  maxLength={60}
                   placeholder="Jean"
                   className="w-full rounded-xl border border-charcoal/15 bg-cream px-4 py-3 font-body text-charcoal outline-none focus:border-charcoal/40"
                 />
@@ -85,6 +86,7 @@ export default function ContactForm({
                   required
                   type="email"
                   name="email"
+                  maxLength={254}
                   placeholder="jean@exemple.fr"
                   className="w-full rounded-xl border border-charcoal/15 bg-cream px-4 py-3 font-body text-charcoal outline-none focus:border-charcoal/40"
                 />
@@ -98,6 +100,7 @@ export default function ContactForm({
                   required
                   type="tel"
                   name="telephone"
+                  maxLength={40}
                   placeholder="06 12 34 56 78"
                   className="w-full rounded-xl border border-charcoal/15 bg-cream px-4 py-3 font-body text-charcoal outline-none focus:border-charcoal/40"
                 />
@@ -110,6 +113,7 @@ export default function ContactForm({
                 <input
                   required
                   name="site"
+                  maxLength={200}
                   placeholder="monsite.fr ou ex : boutique de vêtements en ligne"
                   className="w-full rounded-xl border border-charcoal/15 bg-cream px-4 py-3 font-body text-charcoal outline-none focus:border-charcoal/40"
                 />
@@ -140,6 +144,7 @@ export default function ContactForm({
                 </label>
                 <textarea
                   name="message"
+                  maxLength={3000}
                   rows={4}
                   placeholder="Décrivez votre activité et vos objectifs..."
                   className="w-full rounded-xl border border-charcoal/15 bg-cream px-4 py-3 font-body text-charcoal outline-none focus:border-charcoal/40"
